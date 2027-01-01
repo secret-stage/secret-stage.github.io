@@ -1,6 +1,6 @@
 // Put your links here. Empty ones show "Coming soon".
 window.LINKS = {
-  discord: '',
+  discord: 'https://discord.gg/jNmzgExNhC',
   patreon: '',
   github: 'https://github.com/secret-stage',
   youtube: '',
