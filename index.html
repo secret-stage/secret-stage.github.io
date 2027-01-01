@@ -41,13 +41,13 @@ header>nav a{min-height:44px;display:inline-flex;align-items:center;text-decorat
 @media(max-width:760px){header>nav a{display:none}.hero{grid-template-columns:minmax(0,1fr);padding-top:4px}.hero>div:last-child{order:-1}#stick{max-height:38vh}}
 </style>
 <header>
-<nav aria-label="Main"><a href="#box" data-t="0">Will it run?</a><a href="#install" data-t="1">Install</a><a href="#faq" data-t="2">FAQ</a><a href="#support" data-t="3">Support</a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
+<nav aria-label="Main"><a href="#box" data-t="0">Will it run?</a><a href="#install" data-t="1">Install</a><a href="#faq" data-t="2">FAQ</a><a href="guide.html" data-t="58">Guide</a><a href="#support" data-t="3">Support</a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
 <section class="hero">
 <div>
 <h1>Secret Stage</h1>
 <p data-t="4">A free retro gaming system for Amlogic TV boxes. Power on, pick a game, play.</p>
-<div class="acts"><a class="btn" href="#box" data-t="5">Check my box</a><a class="btn b" href="#intro" data-t="6">Watch the intro</a></div>
-<p class="now" data-t="7">In development. There is no public download yet.</p>
+<div class="acts"><a class="btn" id="dl" data-t="59" style="display:none">Download</a><a class="btn" href="#box" data-t="5">Check my box</a><a class="btn b" href="#intro" data-t="6">Watch the intro</a></div>
+<p class="now" id="now" data-t="7">In development. There is no public download yet.</p>
 </div>
 <div><svg id="stick" viewBox="0 0 300 340" role="img" aria-label="Arcade joystick inside a black plate, shaped like a keyhole"><rect x="10" y="10" width="280" height="320" rx="72" fill="#17130f"/><path id="flare" fill="#fff8e6" d="M132 158h36l42 128H90z"/><g id="ball" transform="translate(150 116)"><circle r="66" fill="#ee3a2c"/><path d="M-39-7a40 40 0 0 1 28-31" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/></g></svg></div>
 </section>
@@ -100,7 +100,8 @@ video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#
 <li><svg viewBox="0 0 150 92" aria-hidden="true"><path d="M6 18h42l10 12h54v56H6z" fill="#17130f"/><path d="M62 56h62m-20-20 20 20-20 20" fill="none" stroke="#ee3a2c" stroke-width="13"/></svg><h3 data-t="23">Pick your box</h3><p data-t="24">On the COREELEC drive, open CHOOSE YOUR BOX.exe and select your chip and RAM.</p></li>
 <li><svg viewBox="0 0 150 92" aria-hidden="true"><rect x="4" y="34" width="122" height="52" rx="14" fill="#17130f"/><circle cx="26" cy="60" r="7" fill="#ee3a2c"/><path d="M84 60h24" stroke="#ffc21a" stroke-width="8" stroke-linecap="round"/><path d="M44 24V6M64 24V2M84 24V6" stroke="#17130f" stroke-width="7" stroke-linecap="round"/></svg><h3 data-t="25">Plug in and power on</h3><p data-t="26">Put the drive in the box, connect your controller and turn it on.</p></li>
 </ol>
-<p class="note" data-t="27">These steps are for the first public version. We'll announce it on Discord.</p>
+<p style="margin-top:36px"><a class="btn b" href="guide.html" data-t="58">Guide</a></p>
+<p class="note" id="note" data-t="27">These steps are for the first public version. We'll announce it on Discord.</p>
 </section>
 
 <style>
@@ -143,6 +144,9 @@ const t=n=>(window.LANG[lang]||window.LANG.en)[n];
 
 // Links: fill them in config.js. Empty ones say "coming soon".
 const links=()=>document.querySelectorAll('[data-link]').forEach(a=>{const u=(window.LINKS||{})[a.dataset.link],s=a.querySelector('span');if(u)a.href=u;else s.textContent=t(47)});
+
+// Download button: appears when config.js has the link
+if((window.LINKS||{}).download){$('dl').href=window.LINKS.download;$('dl').style.display='';$('now').hidden=$('note').hidden=true}
 
 // Box checker. Files included in CoreELEC 21.3 (Amlogic-ne).
 const C={

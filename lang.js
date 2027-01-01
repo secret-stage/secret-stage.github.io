@@ -58,7 +58,9 @@ window.LANG={
 "This chip only has files for 2 and 4 GB.",
 "Pick the one for your box model:",
 "Use the 1gbit file if your box has Gigabit Ethernet:",
-"Your file is:"
+"Your file is:",
+"Guide",
+"Download"
 ],
 "es": [
 "¿Sirve en mi caja?",
@@ -118,7 +120,9 @@ window.LANG={
 "Este chip solo tiene archivos para 2 y 4 GB.",
 "Elige el de tu modelo de caja:",
 "Usa el archivo 1gbit si tu caja trae red Gigabit:",
-"Tu archivo es:"
+"Tu archivo es:",
+"Guía",
+"Descargar"
 ],
 "pt": [
 "Funciona na minha caixa?",
@@ -178,7 +182,9 @@ window.LANG={
 "Este chip só tem arquivos para 2 e 4 GB.",
 "Escolha o do modelo da sua caixa:",
 "Use o arquivo 1gbit se sua caixa tem rede Gigabit:",
-"Seu arquivo é:"
+"Seu arquivo é:",
+"Guia",
+"Baixar"
 ],
 "fr": [
 "Compatible ?",
@@ -238,7 +244,9 @@ window.LANG={
 "Cette puce n'a de fichiers que pour 2 et 4 Go.",
 "Choisissez celui de votre modèle :",
 "Prenez le fichier 1gbit si votre boîtier a un port Gigabit :",
-"Votre fichier :"
+"Votre fichier :",
+"Guide",
+"Télécharger"
 ],
 "de": [
 "Läuft es?",
@@ -298,7 +306,9 @@ window.LANG={
 "Für diesen Chip gibt es nur Dateien für 2 und 4 GB.",
 "Wähle die für dein Modell:",
 "Nimm die 1gbit-Datei, wenn deine Box Gigabit-Ethernet hat:",
-"Deine Datei:"
+"Deine Datei:",
+"Anleitung",
+"Herunterladen"
 ],
 "it": [
 "Funziona sul mio box?",
@@ -358,7 +368,9 @@ window.LANG={
 "Questo chip ha solo file per 2 e 4 GB.",
 "Scegli quello del tuo modello:",
 "Usa il file 1gbit se il tuo box ha la rete Gigabit:",
-"Il tuo file è:"
+"Il tuo file è:",
+"Guida",
+"Scarica"
 ],
 "pl": [
 "Czy zadziała?",
@@ -418,7 +430,9 @@ window.LANG={
 "Ten układ ma pliki tylko dla 2 i 4 GB.",
 "Wybierz plik dla swojego modelu:",
 "Użyj pliku 1gbit, jeśli box ma sieć Gigabit:",
-"Twój plik:"
+"Twój plik:",
+"Poradnik",
+"Pobierz"
 ],
 "tr": [
 "Çalışır mı?",
@@ -478,7 +492,9 @@ window.LANG={
 "Bu çipin yalnızca 2 ve 4 GB dosyaları var.",
 "Kutu modeline uygun olanı seç:",
 "Kutunda Gigabit ağ varsa 1gbit dosyasını kullan:",
-"Senin dosyan:"
+"Senin dosyan:",
+"Kılavuz",
+"İndir"
 ],
 "id": [
 "Bisa di box saya?",
@@ -538,7 +554,9 @@ window.LANG={
 "Chip ini hanya punya file untuk 2 dan 4 GB.",
 "Pilih yang sesuai model box kamu:",
 "Pakai file 1gbit jika box kamu punya jaringan Gigabit:",
-"File kamu:"
+"File kamu:",
+"Panduan",
+"Unduh"
 ],
 "ru": [
 "Подойдёт ли?",
@@ -598,7 +616,9 @@ window.LANG={
 "У этого чипа есть файлы только для 2 и 4 ГБ.",
 "Выберите файл для своей модели:",
 "Берите файл 1gbit, если в приставке гигабитная сеть:",
-"Ваш файл:"
+"Ваш файл:",
+"Руководство",
+"Скачать"
 ],
 "ja": [
 "動く？",
@@ -658,7 +678,9 @@ window.LANG={
 "このチップのファイルは2GBと4GB用だけです。",
 "本体のモデルに合うものを選んでください：",
 "ギガビットLANの本体なら1gbitのファイルを使ってください：",
-"使うファイル："
+"使うファイル：",
+"ガイド",
+"ダウンロード"
 ],
 "zh": [
 "能用吗？",
@@ -718,7 +740,9 @@ window.LANG={
 "此芯片只有 2 GB 和 4 GB 的文件。",
 "选择与你的盒子型号对应的文件：",
 "如果盒子有千兆网口，请使用 1gbit 文件：",
-"你的文件："
+"你的文件：",
+"指南",
+"下载"
 ],
 "ko": [
 "되나요?",
@@ -778,6 +802,8 @@ window.LANG={
 "이 칩은 2GB와 4GB용 파일만 있습니다.",
 "박스 모델에 맞는 것을 고르세요:",
 "기가비트 랜이 있는 박스라면 1gbit 파일을 쓰세요:",
-"사용할 파일:"
+"사용할 파일:",
+"가이드",
+"다운로드"
 ]
 };
