@@ -32,7 +32,7 @@ section,footer,header>nav{padding-inline:max(20px,calc((100vw - 1200px)/2))}sect
 <style>
 header>nav{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;padding-block:14px;font-weight:600}
 header>nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}header>nav a:hover{text-decoration:underline}
-#lang{margin-left:auto;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:12px;background:none;color:inherit;font:600 16px Onest,sans-serif;cursor:pointer}
+#lang{margin-left:auto;min-height:44px;padding:0 12px;border:2px solid var(--ink);border-radius:12px;background:none;color:inherit;font:600 16px Onest,sans-serif;cursor:pointer}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 56px;align-items:center;padding-block:20px clamp(48px,6vw,80px)}
 .hero h1{font-size:clamp(40px,7.2vw,92px);line-height:1}
 .hero p{font-size:clamp(18px,1.7vw,21px);max-width:38ch;margin:22px 0 28px}
@@ -41,13 +41,13 @@ header>nav a{min-height:44px;display:inline-flex;align-items:center;text-decorat
 @media(max-width:760px){header>nav a{display:none}.hero{grid-template-columns:minmax(0,1fr);padding-top:4px}.hero>div:last-child{order:-1}#stick{max-height:38vh}}
 </style>
 <header>
-<nav aria-label="Main"><a href="#box" data-es="¿Sirve en mi caja?">Will it run?</a><a href="#install" data-es="Instalar">Install</a><a href="#faq" data-es="Preguntas">FAQ</a><a href="#support" data-es="Apoyar">Support</a><button id="lang" lang="es">Español</button></nav>
+<nav aria-label="Main"><a href="#box" data-t="0">Will it run?</a><a href="#install" data-t="1">Install</a><a href="#faq" data-t="2">FAQ</a><a href="#support" data-t="3">Support</a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
 <section class="hero">
 <div>
 <h1>Secret Stage</h1>
-<p data-es="Un sistema retro gratis para TV Box con chip Amlogic. Prende la caja, elige un juego y juega.">A free retro gaming system for Amlogic TV boxes. Power on, pick a game, play.</p>
-<div class="acts"><a class="btn" href="#box" data-es="Revisar mi caja">Check my box</a><a class="btn b" href="#intro" data-es="Ver la intro">Watch the intro</a></div>
-<p class="now" data-es="En desarrollo. Todavía no hay descarga pública.">In development. There is no public download yet.</p>
+<p data-t="4">A free retro gaming system for Amlogic TV boxes. Power on, pick a game, play.</p>
+<div class="acts"><a class="btn" href="#box" data-t="5">Check my box</a><a class="btn b" href="#intro" data-t="6">Watch the intro</a></div>
+<p class="now" data-t="7">In development. There is no public download yet.</p>
 </div>
 <div><svg id="stick" viewBox="0 0 300 340" role="img" aria-label="Arcade joystick inside a black plate, shaped like a keyhole"><rect x="10" y="10" width="280" height="320" rx="72" fill="#17130f"/><path id="flare" fill="#fff8e6" d="M132 158h36l42 128H90z"/><g id="ball" transform="translate(150 116)"><circle r="66" fill="#ee3a2c"/><path d="M-39-7a40 40 0 0 1 28-31" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/></g></svg></div>
 </section>
@@ -62,9 +62,9 @@ video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#
 <section id="intro" class="dark intro">
 <video controls playsinline preload="metadata" poster="assets/poster.jpg" src="assets/intro.mp4" aria-label="Secret Stage intro, nine seconds"></video>
 <div class="facts">
-<div><h3 data-es="Tu Android no se toca">Your Android stays put</h3><p data-es="Corre desde una microSD o una USB. La quitas y la caja vuelve a la normalidad.">It runs from a microSD card or USB drive. Take it out and the box goes back to normal.</p></div>
-<div><h3 data-es="Hecho para la tele">Made for the TV</h3><p data-es="Un menú propio que se maneja con el control, sin teclado ni ratón.">Its own menu, driven by your controller. No keyboard or mouse.</p></div>
-<div><h3 data-es="Sobre bases conocidas">Built on solid ground</h3><p data-es="CoreELEC hace funcionar la caja y RetroArch corre los juegos.">CoreELEC runs the box and RetroArch runs the games.</p></div>
+<div><h3 data-t="8">Your Android stays put</h3><p data-t="9">It runs from a microSD card or USB drive. Take it out and the box goes back to normal.</p></div>
+<div><h3 data-t="10">Made for the TV</h3><p data-t="11">Its own menu, driven by your controller. No keyboard or mouse.</p></div>
+<div><h3 data-t="12">Built on solid ground</h3><p data-t="13">CoreELEC runs the box and RetroArch runs the games.</p></div>
 </div>
 </section>
 
@@ -81,9 +81,9 @@ video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#
 @media(max-width:800px){#box{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="box" class="cream">
-<h2 data-es="¿Funciona en mi caja?">Will it run on my box?</h2>
-<p class="lead" data-es="Elige tu chip y tu memoria. Te decimos qué archivo dtb necesitas.">Pick your chip and RAM. We'll tell you which dtb file you need.</p>
-<div class="pick"><h3 data-es="Probado en una caja real">Tested on a real box</h3><div class="opts" id="c-ok"></div><h3 data-es="Debería funcionar, falta probarlo">Should work, not tested yet</h3><div class="opts" id="c-try"></div><h3 data-es="Más adelante">Later on</h3><div class="opts" id="c-later"></div><h3 data-es="Memoria RAM">RAM</h3><div class="opts" id="ram"></div></div>
+<h2 data-t="14">Will it run on my box?</h2>
+<p class="lead" data-t="15">Pick your chip and RAM to see if it's supported and which dtb file it uses.</p>
+<div class="pick"><h3 data-t="16">Tested on a real box</h3><div class="opts" id="c-ok"></div><h3 data-t="17">Should work, not tested yet</h3><div class="opts" id="c-try"></div><h3 data-t="18">Later on</h3><div class="opts" id="c-later"></div><h3 data-t="19">RAM</h3><div class="opts" id="ram"></div></div>
 <div id="out" aria-live="polite"></div>
 </section>
 
@@ -94,29 +94,29 @@ video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#
 @media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="install">
-<h2 data-es="Tres pasos para instalarlo">Three steps to install it</h2>
+<h2 data-t="20">Three steps to install it</h2>
 <ol class="steps">
-<li><svg viewBox="0 0 110 92" aria-hidden="true"><path d="M22 4h46l20 20v64H22z" fill="#17130f"/><path d="M32 12h7v16h-7zM44 12h7v16h-7zM56 12h7v16h-7z" fill="#ffc21a"/><circle cx="55" cy="58" r="15" fill="#ee3a2c"/></svg><h3 data-es="Graba la imagen">Write the image</h3><p data-es="Ponla en una microSD o una USB. Se borra todo lo que tenga.">Put it on a microSD card or USB drive. This erases everything on it.</p></li>
-<li><svg viewBox="0 0 150 92" aria-hidden="true"><path d="M6 18h42l10 12h54v56H6z" fill="#17130f"/><path d="M62 56h62m-20-20 20 20-20 20" fill="none" stroke="#ee3a2c" stroke-width="13"/></svg><h3 data-es="Copia tu dtb">Copy your dtb</h3><p data-es="Búscalo en la carpeta <code>device_trees</code>, cópialo a la raíz y renómbralo <code>dtb.img</code>.">Find it in the <code>device_trees</code> folder, copy it to the root of the drive and rename it <code>dtb.img</code>.</p></li>
-<li><svg viewBox="0 0 150 92" aria-hidden="true"><rect x="4" y="34" width="122" height="52" rx="14" fill="#17130f"/><circle cx="26" cy="60" r="7" fill="#ee3a2c"/><path d="M84 60h24" stroke="#ffc21a" stroke-width="8" stroke-linecap="round"/><path d="M44 24V6M64 24V2M84 24V6" stroke="#17130f" stroke-width="7" stroke-linecap="round"/></svg><h3 data-es="Conecta y prende">Plug in and power on</h3><p data-es="Pon la memoria en la caja, conecta tu control y préndela.">Put the drive in the box, connect your controller and turn it on.</p></li>
+<li><svg viewBox="0 0 110 92" aria-hidden="true"><path d="M22 4h46l20 20v64H22z" fill="#17130f"/><path d="M32 12h7v16h-7zM44 12h7v16h-7zM56 12h7v16h-7z" fill="#ffc21a"/><circle cx="55" cy="58" r="15" fill="#ee3a2c"/></svg><h3 data-t="21">Write the image</h3><p data-t="22">Put it on a microSD card or USB drive. This erases everything on it.</p></li>
+<li><svg viewBox="0 0 150 92" aria-hidden="true"><path d="M6 18h42l10 12h54v56H6z" fill="#17130f"/><path d="M62 56h62m-20-20 20 20-20 20" fill="none" stroke="#ee3a2c" stroke-width="13"/></svg><h3 data-t="23">Pick your box</h3><p data-t="24">On the COREELEC drive, open CHOOSE YOUR BOX.exe and select your chip and RAM.</p></li>
+<li><svg viewBox="0 0 150 92" aria-hidden="true"><rect x="4" y="34" width="122" height="52" rx="14" fill="#17130f"/><circle cx="26" cy="60" r="7" fill="#ee3a2c"/><path d="M84 60h24" stroke="#ffc21a" stroke-width="8" stroke-linecap="round"/><path d="M44 24V6M64 24V2M84 24V6" stroke="#17130f" stroke-width="7" stroke-linecap="round"/></svg><h3 data-t="25">Plug in and power on</h3><p data-t="26">Put the drive in the box, connect your controller and turn it on.</p></li>
 </ol>
-<p class="note" data-es="Estos pasos serán para la primera versión pública. Avisaremos en Discord cuando salga.">These steps are for the first public version. We'll announce it on Discord.</p>
+<p class="note" data-t="27">These steps are for the first public version. We'll announce it on Discord.</p>
 </section>
 
 <style>
 #faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 64px}
 dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 48px}dt{font-weight:700;font-size:19px;line-height:1.3}dd{margin:6px 0 0}
-@media(max-width:900px){#faq{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1100px){#faq{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="faq" class="cream">
-<h2 data-es="Preguntas frecuentes">Good questions</h2>
+<h2 data-t="28">Good questions</h2>
 <dl>
-<div><dt data-es="¿Cuánto cuesta?">How much is it?</dt><dd data-es="Nada. Si alguien te lo vendió, no fuimos nosotros.">Nothing. If someone sold it to you, it wasn't us.</dd></div>
-<div><dt data-es="¿Trae juegos?">Does it come with games?</dt><dd data-es="No trae ROMs ni BIOS con derechos. Tú pones los juegos que sean tuyos.">No copyrighted ROMs or BIOS are included. You bring the games you own.</dd></div>
-<div><dt data-es="¿Sirve en Allwinner o Rockchip?">Does it work on Allwinner or Rockchip?</dt><dd data-es="No. Está hecho para chips Amlogic.">No. It's made for Amlogic chips.</dd></div>
-<div><dt data-es="¿Cómo sé qué chip tengo?">How do I find my chip?</dt><dd data-es="Mira los ajustes de Android o una app de información del sistema. En cajas genéricas, la etiqueta puede mentir.">Look in Android settings or a system info app. On generic boxes, the label can be wrong.</dd></div>
-<div><dt data-es="¿Qué es un dtb?">What is a dtb?</dt><dd data-es="El archivo que le dice al sistema qué caja tienes.">The file that tells the system which box you have.</dd></div>
-<div><dt data-es="¿Y si tengo 1 GB de memoria?">What if I only have 1 GB of RAM?</dt><dd data-es="Por ahora no hay un dtb para esa memoria.">There's no dtb for that size right now.</dd></div>
+<div><dt data-t="29">How much is it?</dt><dd data-t="30">Nothing. If someone sold it to you, it wasn't us.</dd></div>
+<div><dt data-t="31">Does it come with games?</dt><dd data-t="32">No copyrighted ROMs or BIOS are included. You bring the games you own.</dd></div>
+<div><dt data-t="33">Does it work on Allwinner or Rockchip?</dt><dd data-t="34">No. It's made for Amlogic chips.</dd></div>
+<div><dt data-t="35">How do I find my chip?</dt><dd data-t="36">Look in Android settings or a system info app. On generic boxes, the label can be wrong.</dd></div>
+<div><dt data-t="37">What is a dtb?</dt><dd data-t="38">The file that tells the system which box you have.</dd></div>
+<div><dt data-t="39">What if I only have 1 GB of RAM?</dt><dd data-t="40">There's no dtb for that size right now.</dd></div>
 </dl>
 </section>
 
@@ -128,19 +128,21 @@ footer{background:var(--ink);color:#b9ae9b;padding-block:8px 48px;font-size:15px
 @media(max-width:800px){#support{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="support" class="dark">
-<div><h2 data-es="Ayuda a probar más cajas">Help us test more boxes</h2><p data-es="Las donaciones sirven para comprar cajas y controles de prueba. Son voluntarias y no desbloquean nada: todos reciben la misma versión.">Donations go toward boxes and controllers to test with. They're optional and unlock nothing: everyone gets the same version.</p></div>
-<div class="links"><a data-link="patreon">Patreon <span data-es="Apoya el proyecto">Support the project</span></a><a data-link="discord">Discord <span data-es="Ayuda y novedades">Help and news</span></a><a data-link="github">GitHub <span data-es="Código y descargas">Code and downloads</span></a><a data-link="youtube">YouTube <span>Videos</span></a></div>
+<div><h2 data-t="41">Help us test more boxes</h2><p data-t="42">Donations go toward boxes and controllers to test with. They're optional and unlock nothing: everyone gets the same version.</p></div>
+<div class="links"><a data-link="patreon">Patreon <span data-t="43">Support the project</span></a><a data-link="discord">Discord <span data-t="44">Help and news</span></a><a data-link="github">GitHub <span data-t="45">Code and downloads</span></a><a data-link="youtube">YouTube <span>Videos</span></a></div>
 </section>
-<footer><p data-es="Secret Stage es un proyecto independiente. No está afiliado a CoreELEC, RetroArch ni a ninguna marca de consolas o cajas.">Secret Stage is an independent project. It is not affiliated with CoreELEC, RetroArch or any console or box brand.</p></footer>
+<footer><p data-t="46">Secret Stage is an independent project. It is not affiliated with CoreELEC, RetroArch or any console or box brand.</p></footer>
 
 <script src="config.js"></script>
+<script src="lang.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);let lang='en';
-const t=(en,es)=>lang==='es'?es:en;
+// Every text lives in lang.js, in the same order as the data-t numbers.
+const t=n=>(window.LANG[lang]||window.LANG.en)[n];
 
 // Links: fill them in config.js. Empty ones say "coming soon".
-const links=()=>document.querySelectorAll('[data-link]').forEach(a=>{const u=(window.LINKS||{})[a.dataset.link],s=a.querySelector('span');if(u)a.href=u;else s.textContent=t('Coming soon','Próximamente')});
+const links=()=>document.querySelectorAll('[data-link]').forEach(a=>{const u=(window.LINKS||{})[a.dataset.link],s=a.querySelector('span');if(u)a.href=u;else s.textContent=t(47)});
 
 // Box checker. Files included in CoreELEC 21.3 (Amlogic-ne).
 const C={
@@ -155,20 +157,20 @@ const btn=(v,on,k,l)=>`<button type="button" data-${k}="${v}" aria-pressed="${on
 function box(){
 for(const g of['ok','try','later'])$('c-'+g).innerHTML=Object.keys(C).filter(k=>C[k].g===g).map(k=>btn(k,k===chip,'chip',k)).join('');
 $('ram').innerHTML=[1,2,4,8].map(n=>btn(n,n===ram,'ram',n+' GB')).join('');
-const c=C[chip],f=c.m||c.d?.[ram],st={ok:ram===2?t('Tested','Probado'):t('Chip tested, this size not yet','Chip probado, falta esta memoria'),try:t('Not tested yet','Falta probarlo'),later:t('Not supported yet','Todavía no funciona')}[c.g];
+const c=C[chip],f=c.m||c.d?.[ram],st={ok:ram===2?t(48):t(49),try:t(50),later:t(51)}[c.g];
 let h=`<h3>${chip}${c.d?`, ${ram} GB`:''}</h3>`;
-if(c.g==='later')h+=`<span class="st">${st}</span><p>${t("We'll look at this chip once CoreELEC 22 is stable.",'Revisaremos este chip cuando CoreELEC 22 sea estable.')}</p>`;
-else if(!f)h+=`<span class="st">${t('No dtb for this size','No hay dtb para esa memoria')}</span><p>${t('This chip only has files for 2 and 4 GB.','Este chip solo tiene archivos para 2 y 4 GB.')}</p>`;
-else h+=`<span class="st">${st}</span><p>${c.m?t('Pick the one for your box model:','Elige el de tu modelo de caja:'):c.gb?t('Use the 1gbit file if your box has Gigabit Ethernet:','Usa el archivo 1gbit si tu caja trae red Gigabit:'):t('Your file is:','Tu archivo es:')}</p><div>${f.map(x=>`<code>${x}.dtb</code>`).join('')}</div>`;
+if(c.g==='later')h+=`<span class="st">${st}</span><p>${t(52)}</p>`;
+else if(!f)h+=`<span class="st">${t(53)}</span><p>${t(54)}</p>`;
+else h+=`<span class="st">${st}</span><p>${c.m?t(55):c.gb?t(56):t(57)}</p><div>${f.map(x=>`<code>${x}.dtb</code>`).join('')}</div>`;
 $('out').innerHTML=h}
 $('box').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.chip?'chip':'ram';if(k==='chip')chip=b.dataset.chip;else ram=+b.dataset.ram;box();document.querySelector(`[data-${k}="${b.dataset[k]}"]`).focus()});
 
-// English first; the button switches to Spanish and remembers it.
-const tr=[...document.querySelectorAll('[data-es]')].map(e=>[e,e.innerHTML,e.dataset.es]);
-function setLang(l){lang=l;document.documentElement.lang=l;tr.forEach(([e,a,b])=>{e.innerHTML=l==='es'?b:a});$('lang').textContent=l==='es'?'English':'Español';$('lang').lang=l==='es'?'en':'es';links();box()}
-$('lang').onclick=()=>{setLang(lang==='es'?'en':'es');try{localStorage.setItem('lang',lang)}catch{}};
+// English first; the choice is remembered and shared with the test page.
+const tr=[...document.querySelectorAll('[data-t]')];
+function setLang(l){lang=window.LANG[l]?l:'en';document.documentElement.lang=lang==='zh'?'zh-Hans':lang;tr.forEach(e=>{e.textContent=t(+e.dataset.t)});$('lang').value=lang;links();box()}
+$('lang').onchange=e=>{setLang(e.target.value);try{localStorage.setItem('lang',lang)}catch{}};
 let saved='en';try{saved=localStorage.getItem('lang')||'en'}catch{}
-setLang(saved==='es'?'es':'en');
+setLang(saved);
 
 // Joystick: follows the pointer and the arrow keys.
 let a=0,to=0,raf=0;const still=matchMedia('(prefers-reduced-motion: reduce)');
