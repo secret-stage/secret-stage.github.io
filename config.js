@@ -2,6 +2,6 @@
 window.LINKS = {
   discord: '',
   patreon: '',
-  github: '',
+  github: 'https://github.com/secret-stage',
   youtube: '',
 };
