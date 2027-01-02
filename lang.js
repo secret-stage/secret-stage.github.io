@@ -60,7 +60,8 @@ window.LANG={
 "Use the 1gbit file if your box has Gigabit Ethernet:",
 "Your file is:",
 "Guide",
-"Download"
+"Download",
+"Tools"
 ],
 "es": [
 "¿Sirve en mi caja?",
@@ -122,7 +123,8 @@ window.LANG={
 "Usa el archivo 1gbit si tu caja trae red Gigabit:",
 "Tu archivo es:",
 "Guía",
-"Descargar"
+"Descargar",
+"Herramientas"
 ],
 "pt": [
 "Funciona na minha caixa?",
@@ -184,7 +186,8 @@ window.LANG={
 "Use o arquivo 1gbit se sua caixa tem rede Gigabit:",
 "Seu arquivo é:",
 "Guia",
-"Baixar"
+"Baixar",
+"Ferramentas"
 ],
 "fr": [
 "Compatible ?",
@@ -246,7 +249,8 @@ window.LANG={
 "Prenez le fichier 1gbit si votre boîtier a un port Gigabit :",
 "Votre fichier :",
 "Guide",
-"Télécharger"
+"Télécharger",
+"Outils"
 ],
 "de": [
 "Läuft es?",
@@ -308,7 +312,8 @@ window.LANG={
 "Nimm die 1gbit-Datei, wenn deine Box Gigabit-Ethernet hat:",
 "Deine Datei:",
 "Anleitung",
-"Herunterladen"
+"Herunterladen",
+"Werkzeuge"
 ],
 "it": [
 "Funziona sul mio box?",
@@ -370,7 +375,8 @@ window.LANG={
 "Usa il file 1gbit se il tuo box ha la rete Gigabit:",
 "Il tuo file è:",
 "Guida",
-"Scarica"
+"Scarica",
+"Strumenti"
 ],
 "pl": [
 "Czy zadziała?",
@@ -432,7 +438,8 @@ window.LANG={
 "Użyj pliku 1gbit, jeśli box ma sieć Gigabit:",
 "Twój plik:",
 "Poradnik",
-"Pobierz"
+"Pobierz",
+"Narzędzia"
 ],
 "tr": [
 "Çalışır mı?",
@@ -494,7 +501,8 @@ window.LANG={
 "Kutunda Gigabit ağ varsa 1gbit dosyasını kullan:",
 "Senin dosyan:",
 "Kılavuz",
-"İndir"
+"İndir",
+"Araçlar"
 ],
 "id": [
 "Bisa di box saya?",
@@ -556,7 +564,8 @@ window.LANG={
 "Pakai file 1gbit jika box kamu punya jaringan Gigabit:",
 "File kamu:",
 "Panduan",
-"Unduh"
+"Unduh",
+"Alat"
 ],
 "ru": [
 "Подойдёт ли?",
@@ -618,7 +627,8 @@ window.LANG={
 "Берите файл 1gbit, если в приставке гигабитная сеть:",
 "Ваш файл:",
 "Руководство",
-"Скачать"
+"Скачать",
+"Инструменты"
 ],
 "ja": [
 "動く？",
@@ -680,7 +690,8 @@ window.LANG={
 "ギガビットLANの本体なら1gbitのファイルを使ってください：",
 "使うファイル：",
 "ガイド",
-"ダウンロード"
+"ダウンロード",
+"ツール"
 ],
 "zh": [
 "能用吗？",
@@ -742,7 +753,8 @@ window.LANG={
 "如果盒子有千兆网口，请使用 1gbit 文件：",
 "你的文件：",
 "指南",
-"下载"
+"下载",
+"工具"
 ],
 "ko": [
 "되나요?",
@@ -804,6 +816,7 @@ window.LANG={
 "기가비트 랜이 있는 박스라면 1gbit 파일을 쓰세요:",
 "사용할 파일:",
 "가이드",
-"다운로드"
+"다운로드",
+"도구"
 ]
 };

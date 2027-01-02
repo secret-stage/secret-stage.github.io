@@ -41,7 +41,7 @@ header>nav a{min-height:44px;display:inline-flex;align-items:center;text-decorat
 @media(max-width:760px){header>nav a{display:none}.hero{grid-template-columns:minmax(0,1fr);padding-top:4px}.hero>div:last-child{order:-1}#stick{max-height:38vh}}
 </style>
 <header>
-<nav aria-label="Main"><a href="#box" data-t="0">Will it run?</a><a href="#install" data-t="1">Install</a><a href="#faq" data-t="2">FAQ</a><a href="guide.html" data-t="58">Guide</a><a href="#support" data-t="3">Follow us</a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
+<nav aria-label="Main"><a href="#box" data-t="0">Will it run?</a><a href="#install" data-t="1">Install</a><a href="#faq" data-t="2">FAQ</a><a href="guide.html" data-t="58">Guide</a><a href="#tools" data-t="60">Tools</a><a href="#support" data-t="3">Follow us</a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
 <section class="hero">
 <div>
 <h1>Secret Stage</h1>
@@ -104,6 +104,9 @@ video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#
 <p class="note" id="note" data-t="27">These steps are for the first public version. We'll announce it on Discord.</p>
 </section>
 
+<style>.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px 0 0}.kit a{display:block;border:2px solid #4a4138;border-radius:18px;padding:24px;color:inherit;text-decoration:none}.kit a:hover{border-color:#ffc21a}.kit h3{color:#ffc21a;margin-bottom:10px}
+@media(max-width:800px){.kit{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="tools" class="dark"><h2 data-k="0"></h2><div class="kit"><a href="tools.html#box"><h3 data-k="25"></h3><p data-k="26"></p></a><a href="tools.html#android"><h3 data-k="2"></h3><p data-k="3"></p></a><a href="tools.html#bios"><h3 data-k="15"></h3><p data-k="16"></p></a></div></section>
 <style>
 #faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 64px}
 dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 48px}dt{font-weight:700;font-size:19px;line-height:1.3}dd{margin:6px 0 0}
@@ -135,7 +138,8 @@ footer{background:var(--ink);color:#b9ae9b;padding-block:8px 48px;font-size:15px
 <footer><p data-t="46">Secret Stage is an independent project. It is not affiliated with CoreELEC, RetroArch or any console or box brand.</p></footer>
 
 <script src="config.js?v=eee36198"></script>
-<script src="lang.js?v=d1e5c214"></script>
+<script src="lang.js?v=72c16f31"></script>
+<script src="tools-lang.js?v=72c71574"></script>
 <script>
 {
 const $=i=>document.getElementById(i);let lang='en';
@@ -171,7 +175,7 @@ $('box').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 
 // English first; the choice is remembered and shared with the test page.
 const tr=[...document.querySelectorAll('[data-t]')];
-function setLang(l){lang=window.LANG[l]?l:'en';document.documentElement.lang=lang==='zh'?'zh-Hans':lang;tr.forEach(e=>{e.textContent=t(+e.dataset.t)});$('lang').value=lang;links();box()}
+function setLang(l){lang=window.LANG[l]?l:'en';document.documentElement.lang=lang==='zh'?'zh-Hans':lang;tr.forEach(e=>{e.textContent=t(+e.dataset.t)});document.querySelectorAll('[data-k]').forEach(e=>e.textContent=window.TOOLS[lang][+e.dataset.k]);$('lang').value=lang;links();box()}
 $('lang').onchange=e=>{setLang(e.target.value);try{localStorage.setItem('lang',lang)}catch{}};
 let saved='en';try{saved=localStorage.getItem('lang')||'en'}catch{}
 setLang(saved);

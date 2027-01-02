@@ -31,7 +31,7 @@ ol{margin:36px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:36
 .steps>.tip{counter-increment:none}.steps>.tip::before{content:"?";background:var(--red);color:#fff}
 .steps p{margin-top:8px}.num{gap:24px;margin-top:30px}.num>li{min-height:46px;max-width:74ch;padding-top:6px}.num>li::before{top:0}
 img{display:block;width:100%;max-width:680px;height:auto;margin-top:22px;border-radius:16px;border:2px solid var(--ink)}
-.sub{margin-top:44px}h2+p,p+p{margin-top:16px}
+@media(max-width:760px){nav.top select{max-width:128px;padding-inline:10px}nav.top a{font-size:15px}}.sub{margin-top:44px}h2+p,p+p{margin-top:16px}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 56px;margin-top:36px}.cards p{margin-top:8px}
 .wide{overflow-x:auto;margin-top:26px}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:start;padding:12px 14px 12px 0;border-bottom:1px solid #d9cdb2;vertical-align:top}thead th{border-bottom:2px solid var(--ink)}tbody th{font-weight:600}
 .yel th,.yel td{border-color:#c99200}.yel thead th{border-color:var(--ink)}code{font:600 16px ui-monospace,Consolas,monospace}.fx{color:#5d5243;font-size:15px}
@@ -44,9 +44,9 @@ details{border-top:2px solid #3a332b}details:last-child{border-bottom:2px solid 
 </style>
 </head>
 <body>
-<header><nav class="top"><a href="./" data-g="3"></a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
+<header><nav class="top"><a href="./" data-g="3" style="margin-right:12px"></a><a href="tools.html" data-k="0"></a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
 <h1 data-g="0"></h1><p class="lead" data-g="1"></p><div class="acts"><a class="btn" id="dl" data-g="2"></a><span id="soon"></span></div></header>
-<section class="dark toc"><a href="#need" data-g="4"></a><a href="#install" data-g="10"></a><a href="#games" data-g="23"></a><a href="#bios" data-g="35"></a><a href="#buttons" data-g="39"></a><a href="#options" data-g="51"></a><a href="#systems" data-g="68"></a><a href="#trouble" data-g="79"></a><a href="tools.html" data-k="0"></a><a href="#help" data-g="96"></a></section>
+<section class="dark toc"><a href="#need" data-g="4"></a><a href="#install" data-g="10"></a><a href="#games" data-g="23"></a><a href="#bios" data-g="35"></a><a href="#buttons" data-g="39"></a><a href="#options" data-g="51"></a><a href="#systems" data-g="68"></a><a href="#trouble" data-g="79"></a><a href="#help" data-g="96"></a></section>
 <section id="need"><h2 data-g="4"></h2><ul><li><span data-g="5"></span>. <a href="./#box" data-g="6"></a></li><li data-g="7"></li><li data-g="8"></li><li data-g="9"></li></ul></section>
 <section id="install" class="yel"><h2 data-g="10"></h2><ol class="steps"><li><h3 data-g="11"></h3><p data-g="12"></p></li><li><h3 data-g="13"></h3><p data-g="14"></p></li><li><h3 data-g="15"></h3><p data-g="16"></p><img data-img="box" width="1000" height="720" loading="lazy" alt=""></li><li><h3 data-g="17"></h3><p data-g="18"></p></li><li class=tip><h3 data-g="19"></h3><p data-g="20"></p><p><a href="tools.html#android" data-k="2"></a></p></li><li><h3 data-g="21"></h3><p data-g="22"></p><img data-img="language" width="1280" height="720" loading="lazy" alt=""></li></ol></section>
 <section id="games"><h2 data-g="23"></h2><p data-g="24"></p><ol class="num"><li data-g="25"></li><li data-g="26"></li><li data-g="27"></li><li data-g="28"></li></ol><p style="margin-top:26px"><a class="btn b" href="#systems" data-g="29"></a></p><img data-img="menu" width="1280" height="720" loading="lazy" alt=""><h3 class="sub" data-g="30"></h3><ul><li data-g="31"></li><li data-g="32"></li><li data-g="33"></li><li data-g="34"></li></ul></section>
@@ -57,9 +57,9 @@ details{border-top:2px solid #3a332b}details:last-child{border-bottom:2px solid 
 <section id="trouble" class="dark"><h2 data-g="79"></h2><div class="qs"><details><summary data-g="80"></summary><p data-g="81"></p></details><details><summary data-g="82"></summary><p data-g="83"></p></details><details><summary data-g="84"></summary><p data-g="85"></p></details><details><summary data-g="86"></summary><p data-g="87"></p></details><details><summary data-g="88"></summary><p data-g="89"></p></details><details><summary data-g="90"></summary><p data-g="91"></p></details><details><summary data-g="92"></summary><p data-g="93"></p></details><details><summary data-g="94"></summary><p data-g="95"></p></details></div></section>
 <section id="help" class="yel"><h2 data-g="96"></h2><p data-g="97"></p><div class="acts" style="margin-top:26px"><a class="btn" id="dc" data-g="98"></a><a class="btn b" href="test.html" data-g="99"></a></div><p class="ai" data-g="100"></p></section>
 <script src="config.js?v=eee36198"></script>
-<script src="lang.js?v=d1e5c214"></script>
+<script src="lang.js?v=72c16f31"></script>
 <script src="guide-lang.js?v=0e0563e4"></script>
-<script src="tools-lang.js?v=8d285c3f"></script>
+<script src="tools-lang.js?v=72c71574"></script>
 <script src="systems.js?v=38b076db"></script>
 <script>
 {
