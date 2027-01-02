@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Extra tools | Secret Stage</title>
+<meta name="description" content="Optional tools for Secret Stage: an Android app that starts it without the toothpick, and a BIOS checker for Windows.">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:Unbounded;src:url(assets/unbounded-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Onest;src:url(assets/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--yel:#ffc21a;--ink:#17130f;--red:#ee3a2c;--cream:#fff8e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--cream);color:var(--ink);font:17px/1.6 Onest,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+h1,h2,h3{font-family:Unbounded,Arial Black,sans-serif;font-weight:800;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,84px);line-height:1}h2{font-size:clamp(26px,3.8vw,42px)}h3{font-size:19px;line-height:1.3}p{margin:0;max-width:64ch}b{font-weight:700}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header,section{padding-inline:max(20px,calc((100vw - 1080px)/2))}section{padding-block:clamp(48px,6.5vw,84px)}
+header{background:var(--yel);padding-block:14px clamp(36px,5vw,56px)}
+nav.top{display:flex;align-items:center;gap:12px;margin-bottom:clamp(28px,5vw,56px)}nav.top a{font-weight:600;margin-right:auto;min-height:44px;display:inline-flex;align-items:center}
+select,input{font:inherit;color:inherit;border:2px solid var(--ink);border-radius:12px;min-height:48px;padding:8px 14px;background:#fff}nav.top select{background:none;font-weight:600;min-height:44px}
+.lead{font-size:clamp(18px,2vw,22px);margin:20px 0 28px;max-width:40ch}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 24px;border-radius:14px;border:2px solid var(--ink);background:var(--ink);color:var(--cream);font:600 17px/1.2 Onest,sans-serif;text-decoration:none}.btn.b{background:none;color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.dark{background:var(--ink);color:var(--cream)}.yel{background:var(--yel)}.dark p{color:#d9cfbd}.dark h3{color:var(--yel)}
+.toc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:22px;gap:0 40px}.toc a{min-height:48px;display:flex;align-items:center;font-weight:600;text-decoration:none;border-bottom:1px solid #3a332b}.toc a:hover{color:var(--yel)}
+ul{margin:22px 0 0;padding-left:22px;display:grid;gap:10px;max-width:68ch}li::marker{color:var(--red)}
+ol{margin:36px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:36px}
+.steps>li,.num>li{counter-increment:n;padding-left:68px;position:relative}.steps>li::before,.num>li::before{content:counter(n);position:absolute;left:0;top:-5px;width:46px;height:46px;border-radius:14px;background:var(--ink);color:var(--yel);font:800 20px/46px Unbounded,sans-serif;text-align:center}
+.steps>.tip{counter-increment:none}.steps>.tip::before{content:"?";background:var(--red);color:#fff}
+.steps p{margin-top:8px}.num{gap:24px;margin-top:30px}.num>li{min-height:46px;max-width:74ch;padding-top:6px}.num>li::before{top:0}
+img{display:block;width:100%;max-width:680px;height:auto;margin-top:22px;border-radius:16px;border:2px solid var(--ink)}
+.sub{margin-top:44px}h2+p,p+p{margin-top:16px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 56px;margin-top:36px}.cards p{margin-top:8px}
+.wide{overflow-x:auto;margin-top:26px}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:start;padding:12px 14px 12px 0;border-bottom:1px solid #d9cdb2;vertical-align:top}thead th{border-bottom:2px solid var(--ink)}tbody th{font-weight:600}
+.yel th,.yel td{border-color:#c99200}.yel thead th{border-color:var(--ink)}code{font:600 16px ui-monospace,Consolas,monospace}.fx{color:#5d5243;font-size:15px}
+#q{display:block;width:100%;max-width:420px;margin-top:26px}.tag{font-weight:600}.tag.y{color:#a9200f}
+details{border-top:2px solid #3a332b}details:last-child{border-bottom:2px solid #3a332b}summary{cursor:pointer;font-weight:600;font-size:19px;padding:16px 0;line-height:1.35}details p{padding-bottom:20px}.qs{margin-top:30px}
+.ai{font-size:15px;margin-top:32px}
+@media(max-width:760px){.toc{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.cards{grid-template-columns:minmax(0,1fr)}.steps>li,.num>li{padding-left:58px}
+#sys thead{display:none}#sys tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:12px 0;border-bottom:1px solid #d9cdb2;gap:2px 14px}#sys th,#sys td{border:0;padding:0}#sys .fx{grid-column:1/-1;grid-row:3}#sys .fo{grid-column:1/-1;grid-row:2}#sys .bi{grid-column:2;grid-row:1}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="top"><a href="guide.html" data-g="0"></a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
+<h1 data-k="0"></h1><p class="lead" data-k="1"></p><p id="soon" data-k="24"></p></header>
+<section class="dark toc" style="grid-template-columns:repeat(2,minmax(0,1fr))"><a href="#android" data-k="2"></a><a href="#bios" data-k="15"></a></section>
+<section id="android"><h2 data-k="2"></h2><p data-k="3"></p><p class="get"><a class="btn" id="apk" data-k="22"></a></p><ol class="num"><li data-k="4"></li><li data-k="5"></li><li data-k="6"></li><li data-k="7"></li><li data-k="8"></li></ol><img data-img="app" width="1280" height="720" loading="lazy" alt="">
+<div class="cards"><div><h3 data-k="9"></h3><p data-k="10"></p></div><div><h3 data-k="11"></h3><p data-k="12"></p></div></div><p class="sub" data-k="13"></p><p data-k="14"></p></section>
+<section id="bios" class="yel"><h2 data-k="15"></h2><p data-k="16"></p><p class="get"><a class="btn" id="exe" data-k="23"></a></p><ol class="num"><li data-k="17"></li><li data-k="18"></li><li data-k="19"></li><li data-k="20"></li></ol><img data-img="bios" width="1100" height="760" loading="lazy" alt=""><p style="margin-top:26px" data-k="21"></p></section>
+<script src="config.js"></script>
+<script src="guide-lang.js"></script>
+<script src="tools-lang.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),A=window.LINKS||{};
+function set(l){const L=window.TOOLS[l]?l:'en',t=window.TOOLS[L];document.documentElement.lang=L==='zh'?'zh-Hans':L;$('lang').value=L;document.title=t[0]+' | Secret Stage';
+document.querySelectorAll('[data-k]').forEach(e=>e.innerHTML=t[+e.dataset.k]);document.querySelectorAll('[data-g]').forEach(e=>e.innerHTML=window.GUIDE[L][+e.dataset.g]);
+document.querySelectorAll('[data-img]').forEach(e=>{e.src=`assets/guide/${e.dataset.img}-${L==='es'?'es':'en'}.webp`;e.alt=t[e.dataset.img==='app'?2:15]});return L}
+// A button shows only when config.js has its link
+for(const [id,k] of [['apk','apk'],['exe','biosTool']]){$(id).href=A[k]||'#';$(id).closest('.get').hidden=!A[k]}
+$('soon').hidden=!!(A.apk&&A.biosTool);
+$('lang').onchange=e=>{const L=set(e.target.value);try{localStorage.setItem('lang',L)}catch{}};
+let s='en';try{s=localStorage.getItem('lang')||'en'}catch{}set(s);if(location.hash)document.querySelector(location.hash)?.scrollIntoView();
+}
+</script>
+</body>
+</html>
