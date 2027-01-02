@@ -46,7 +46,8 @@ details{border-top:2px solid #3a332b}details:last-child{border-bottom:2px solid 
 <body>
 <header><nav class="top"><a href="guide.html" data-g="0"></a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
 <h1 data-k="0"></h1><p class="lead" data-k="1"></p><p id="soon" data-k="24"></p></header>
-<section class="dark toc" style="grid-template-columns:repeat(2,minmax(0,1fr))"><a href="#android" data-k="2"></a><a href="#bios" data-k="15"></a></section>
+<section class="dark toc"><a href="#box" data-k="25"></a><a href="#android" data-k="2"></a><a href="#bios" data-k="15"></a></section>
+<section id="box" class="yel" style="border-top:2px solid #17130f"><h2 data-k="25"></h2><p data-k="26"></p><p class="get"><a class="btn" id="cyb" data-k="23"></a></p><ol class="num"><li data-k="27"></li><li data-k="28"></li><li data-k="29"></li></ol><img data-img="box" width="1000" height="720" loading="lazy" alt=""></section>
 <section id="android"><h2 data-k="2"></h2><p data-k="3"></p><p class="get"><a class="btn" id="apk" data-k="22"></a></p><ol class="num"><li data-k="4"></li><li data-k="5"></li><li data-k="6"></li><li data-k="7"></li><li data-k="8"></li></ol><img data-img="app" width="1280" height="720" loading="lazy" alt="">
 <div class="cards"><div><h3 data-k="9"></h3><p data-k="10"></p></div><div><h3 data-k="11"></h3><p data-k="12"></p></div></div><p class="sub" data-k="13"></p><p data-k="14"></p></section>
 <section id="bios" class="yel"><h2 data-k="15"></h2><p data-k="16"></p><p class="get"><a class="btn" id="exe" data-k="23"></a></p><ol class="num"><li data-k="17"></li><li data-k="18"></li><li data-k="19"></li><li data-k="20"></li></ol><img data-img="bios" width="1100" height="760" loading="lazy" alt=""><p style="margin-top:26px" data-k="21"></p></section>
@@ -58,10 +59,10 @@ details{border-top:2px solid #3a332b}details:last-child{border-bottom:2px solid 
 const $=i=>document.getElementById(i),A=window.LINKS||{};
 function set(l){const L=window.TOOLS[l]?l:'en',t=window.TOOLS[L];document.documentElement.lang=L==='zh'?'zh-Hans':L;$('lang').value=L;document.title=t[0]+' | Secret Stage';
 document.querySelectorAll('[data-k]').forEach(e=>e.innerHTML=t[+e.dataset.k]);document.querySelectorAll('[data-g]').forEach(e=>e.innerHTML=window.GUIDE[L][+e.dataset.g]);
-document.querySelectorAll('[data-img]').forEach(e=>{e.src=`assets/guide/${e.dataset.img}-${L==='es'?'es':'en'}.webp`;e.alt=t[e.dataset.img==='app'?2:15]});return L}
+document.querySelectorAll('[data-img]').forEach(e=>{e.src=`assets/guide/${e.dataset.img}-${L==='es'?'es':'en'}.webp`;e.alt=t[{app:2,bios:15,box:25}[e.dataset.img]]});return L}
 // A button shows only when config.js has its link
-for(const [id,k] of [['apk','apk'],['exe','biosTool']]){$(id).href=A[k]||'#';$(id).closest('.get').hidden=!A[k]}
-$('soon').hidden=!!(A.apk&&A.biosTool);
+for(const [id,k] of [['apk','apk'],['exe','biosTool'],['cyb','boxTool']]){$(id).href=A[k]||'#';$(id).closest('.get').hidden=!A[k]}
+$('soon').hidden=!!(A.apk&&A.biosTool&&A.boxTool);
 $('lang').onchange=e=>{const L=set(e.target.value);try{localStorage.setItem('lang',L)}catch{}};
 let s='en';try{s=localStorage.getItem('lang')||'en'}catch{}set(s);if(location.hash)document.querySelector(location.hash)?.scrollIntoView();
 }

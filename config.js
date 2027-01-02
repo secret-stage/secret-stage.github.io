@@ -3,6 +3,7 @@ window.LINKS = {
   download: '',
   apk: '',
   biosTool: '',
+  boxTool: '',
   discord: 'https://discord.gg/jNmzgExNhC',
   patreon: '',
   github: 'https://github.com/secret-stage',

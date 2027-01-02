@@ -2,7 +2,7 @@
 window.TOOLS={
 "en": [
 "Extra tools",
-"Two optional apps. They aren’t part of the image, so you download them separately.",
+"Three tools that work alongside Secret Stage. Each one downloads separately.",
 "Android app",
 "Go from Android to Secret Stage without the toothpick, or let the box do it by itself.",
 "Open the .apk in Android, on the box. You can download it there or bring it on a USB drive.",
@@ -25,11 +25,16 @@ window.TOOLS={
 "Windows may show a warning the first time. Download it only from here or from our GitHub.",
 "Download for Android",
 "Download for Windows",
-"The downloads open with the first public version."
+"The downloads open with the first public version.",
+"CHOOSE YOUR BOX, for Windows",
+"Tells the drive which box you have. It already comes on the SECRET STAGE drive; download it here if you lose it.",
+"Connect your Secret Stage drive to the PC, with no other system drives, and open CHOOSE YOUR BOX.exe.",
+"Choose your chip and model, then press <b>Use this box</b>.",
+"Changed boxes? Open it again and choose the new one. Your games and progress stay."
 ],
 "es": [
 "Herramientas",
-"Dos apps opcionales. No vienen en la imagen: se descargan aparte.",
+"Tres herramientas que acompañan a Secret Stage. Cada una se descarga aparte.",
 "App para Android",
 "Pasa de Android a Secret Stage sin usar el palillo, o deja que la caja lo haga sola.",
 "Abre el .apk en Android, en la caja. Puedes descargarlo ahí o llevarlo en una memoria USB.",
@@ -52,11 +57,16 @@ window.TOOLS={
 "Windows puede mostrar un aviso la primera vez. Descárgalo solo de aquí o de nuestro GitHub.",
 "Descargar para Android",
 "Descargar para Windows",
-"Las descargas se abren con la primera versión pública."
+"Las descargas se abren con la primera versión pública.",
+"CHOOSE YOUR BOX, para Windows",
+"Le dice a la memoria qué caja tienes. Ya viene en la unidad SECRET STAGE; descárgala aquí si la pierdes.",
+"Conecta tu memoria de Secret Stage a la PC, sin otras memorias de sistema, y abre CHOOSE YOUR BOX.exe.",
+"Elige tu chip y tu modelo, y pulsa <b>Usar esta caja</b>.",
+"¿Cambiaste de caja? Ábrelo otra vez y elige la nueva. Tus juegos y tu avance se quedan."
 ],
 "pt": [
 "Ferramentas",
-"Dois apps opcionais. Eles não vêm na imagem: são baixados à parte.",
+"Três ferramentas que acompanham o Secret Stage. Cada uma é baixada à parte.",
 "App para Android",
 "Vá do Android para o Secret Stage sem usar o palito, ou deixe a caixa fazer isso sozinha.",
 "Abra o .apk no Android, na caixa. Você pode baixá-lo ali ou levá-lo em um pendrive.",
@@ -79,11 +89,16 @@ window.TOOLS={
 "O Windows pode mostrar um aviso na primeira vez. Baixe só daqui ou do nosso GitHub.",
 "Baixar para Android",
 "Baixar para Windows",
-"Os downloads abrem com a primeira versão pública."
+"Os downloads abrem com a primeira versão pública.",
+"CHOOSE YOUR BOX, para Windows",
+"Diz ao pendrive qual caixa você tem. Já vem na unidade SECRET STAGE; baixe aqui se perder.",
+"Conecte o pendrive do Secret Stage ao PC, sem outros pendrives de sistema, e abra o CHOOSE YOUR BOX.exe.",
+"Escolha o chip e o modelo e aperte <b>Usar esta caixa</b>.",
+"Trocou de caixa? Abra de novo e escolha a nova. Seus jogos e seu progresso ficam."
 ],
 "fr": [
 "Outils",
-"Deux applis facultatives. Elles ne sont pas dans l’image : elles se téléchargent à part.",
+"Trois outils qui accompagnent Secret Stage. Chacun se télécharge à part.",
 "Appli Android",
 "Passez d’Android à Secret Stage sans cure-dent, ou laissez le boîtier le faire tout seul.",
 "Ouvrez le .apk dans Android, sur le boîtier. Téléchargez-le là ou apportez-le sur une clé USB.",
@@ -106,11 +121,16 @@ window.TOOLS={
 "Windows peut afficher un avertissement la première fois. Téléchargez-le uniquement ici ou sur notre GitHub.",
 "Télécharger pour Android",
 "Télécharger pour Windows",
-"Les téléchargements ouvriront avec la première version publique."
+"Les téléchargements ouvriront avec la première version publique.",
+"CHOOSE YOUR BOX, pour Windows",
+"Indique à la clé quel boîtier vous avez. Il est déjà sur le lecteur SECRET STAGE ; téléchargez-le ici si vous le perdez.",
+"Branchez votre clé Secret Stage au PC, sans autre clé système, et ouvrez CHOOSE YOUR BOX.exe.",
+"Choisissez la puce et le modèle, puis appuyez sur <b>Utiliser ce boîtier</b>.",
+"Vous changez de boîtier ? Rouvrez-le et choisissez le nouveau. Vos jeux et votre progression restent."
 ],
 "de": [
 "Werkzeuge",
-"Zwei optionale Apps. Sie sind nicht im Image enthalten und werden einzeln heruntergeladen.",
+"Drei Werkzeuge rund um Secret Stage. Jedes wird einzeln heruntergeladen.",
 "Android-App",
 "Wechsle ohne Zahnstocher von Android zu Secret Stage, oder lass es die Box selbst machen.",
 "Öffne die .apk in Android auf der Box. Lade sie dort herunter oder bring sie auf einem USB-Stick mit.",
@@ -133,11 +153,16 @@ window.TOOLS={
 "Windows zeigt beim ersten Mal vielleicht eine Warnung. Lade es nur hier oder von unserem GitHub herunter.",
 "Für Android herunterladen",
 "Für Windows herunterladen",
-"Die Downloads öffnen mit der ersten öffentlichen Version."
+"Die Downloads öffnen mit der ersten öffentlichen Version.",
+"CHOOSE YOUR BOX, für Windows",
+"Sagt dem Laufwerk, welche Box du hast. Es liegt schon auf dem Laufwerk SECRET STAGE. Falls es fehlt, lade es hier herunter.",
+"Schließe dein Secret-Stage-Laufwerk an den PC an, ohne andere Systemlaufwerke, und öffne CHOOSE YOUR BOX.exe.",
+"Wähle Chip und Modell und drücke <b>Diese Box benutzen</b>.",
+"Neue Box? Öffne es noch einmal und wähle sie aus. Spiele und Fortschritt bleiben erhalten."
 ],
 "it": [
 "Strumenti",
-"Due app facoltative. Non sono nell’immagine: si scaricano a parte.",
+"Tre strumenti che accompagnano Secret Stage. Ognuno si scarica a parte.",
 "App per Android",
 "Passa da Android a Secret Stage senza stuzzicadenti, o lascia che il box lo faccia da solo.",
 "Apri il file .apk in Android, sul box. Puoi scaricarlo lì o portarlo su una chiavetta USB.",
@@ -160,11 +185,16 @@ window.TOOLS={
 "Windows può mostrare un avviso la prima volta. Scaricalo solo da qui o dal nostro GitHub.",
 "Scarica per Android",
 "Scarica per Windows",
-"I download si aprono con la prima versione pubblica."
+"I download si aprono con la prima versione pubblica.",
+"CHOOSE YOUR BOX, per Windows",
+"Dice alla chiavetta quale box hai. È già nell’unità SECRET STAGE; scaricalo qui se lo perdi.",
+"Collega al PC la chiavetta di Secret Stage, senza altre chiavette di sistema, e apri CHOOSE YOUR BOX.exe.",
+"Scegli chip e modello, poi premi <b>Usa questo box</b>.",
+"Hai cambiato box? Aprilo di nuovo e scegli quello nuovo. Giochi e progressi restano."
 ],
 "pl": [
 "Narzędzia",
-"Dwie opcjonalne aplikacje. Nie ma ich w obrazie: pobiera się je osobno.",
+"Trzy narzędzia do Secret Stage. Każde pobiera się osobno.",
 "Aplikacja na Androida",
 "Przejdź z Androida do Secret Stage bez wykałaczki albo pozwól, by box robił to sam.",
 "Otwórz plik .apk w Androidzie, na boxie. Możesz go tam pobrać lub przynieść na pendrivie.",
@@ -187,11 +217,16 @@ window.TOOLS={
 "Windows może za pierwszym razem pokazać ostrzeżenie. Pobieraj tylko stąd lub z naszego GitHuba.",
 "Pobierz na Androida",
 "Pobierz dla Windows",
-"Pobieranie ruszy z pierwszą publiczną wersją."
+"Pobieranie ruszy z pierwszą publiczną wersją.",
+"CHOOSE YOUR BOX dla Windows",
+"Mówi nośnikowi, jaki masz box. Jest już na dysku SECRET STAGE; pobierz go tutaj, jeśli zginie.",
+"Podłącz pendrive z Secret Stage do komputera, bez innych nośników z systemem, i otwórz CHOOSE YOUR BOX.exe.",
+"Wybierz układ i model, a potem naciśnij <b>Użyj tego boxa</b>.",
+"Masz nowy box? Otwórz program ponownie i wybierz go. Gry i postępy zostaną."
 ],
 "tr": [
 "Araçlar",
-"İsteğe bağlı iki uygulama. İmajın içinde değiller, ayrı indirilirler.",
+"Secret Stage’e eşlik eden üç araç. Her biri ayrı indirilir.",
 "Android uygulaması",
 "Kürdan kullanmadan Android’den Secret Stage’e geç ya da bunu kutuya bırak.",
 ".apk dosyasını kutudaki Android’de aç. Orada indirebilir ya da USB bellekle taşıyabilirsin.",
@@ -214,11 +249,16 @@ window.TOOLS={
 "Windows ilk seferde uyarı gösterebilir. Yalnızca buradan ya da GitHub sayfamızdan indir.",
 "Android için indir",
 "Windows için indir",
-"İndirmeler ilk herkese açık sürümle başlayacak."
+"İndirmeler ilk herkese açık sürümle başlayacak.",
+"Windows için CHOOSE YOUR BOX",
+"Belleğe hangi kutunun sende olduğunu söyler. SECRET STAGE sürücüsünde zaten var; kaybedersen buradan indir.",
+"Secret Stage belleğini, başka sistem belleği olmadan bilgisayara tak ve CHOOSE YOUR BOX.exe dosyasını aç.",
+"Çipini ve modelini seç, sonra <b>Bu kutuyu kullan</b> düğmesine bas.",
+"Kutunu mu değiştirdin? Yeniden aç ve yenisini seç. Oyunların ve ilerlemen kalır."
 ],
 "id": [
 "Alat tambahan",
-"Dua aplikasi opsional. Keduanya tidak ada di dalam image dan diunduh terpisah.",
+"Tiga alat pendamping Secret Stage. Masing-masing diunduh terpisah.",
 "Aplikasi Android",
 "Pindah dari Android ke Secret Stage tanpa tusuk gigi, atau biarkan box melakukannya sendiri.",
 "Buka file .apk di Android, di box. Unduh di sana atau bawa dengan flashdisk.",
@@ -241,11 +281,16 @@ window.TOOLS={
 "Windows mungkin menampilkan peringatan saat pertama kali. Unduh hanya dari sini atau dari GitHub kami.",
 "Unduh untuk Android",
 "Unduh untuk Windows",
-"Unduhan dibuka bersama versi publik pertama."
+"Unduhan dibuka bersama versi publik pertama.",
+"CHOOSE YOUR BOX, untuk Windows",
+"Memberi tahu drive box apa yang kamu punya. Sudah ada di drive SECRET STAGE; unduh di sini kalau hilang.",
+"Sambungkan flashdisk Secret Stage ke PC, tanpa drive sistem lain, lalu buka CHOOSE YOUR BOX.exe.",
+"Pilih chip dan model, lalu tekan <b>Pakai box ini</b>.",
+"Ganti box? Buka lagi dan pilih yang baru. Game dan progresmu tetap ada."
 ],
 "ru": [
 "Инструменты",
-"Два необязательных приложения. Их нет в образе, они скачиваются отдельно.",
+"Три инструмента для Secret Stage. Каждый скачивается отдельно.",
 "Приложение для Android",
 "Переходите из Android в Secret Stage без зубочистки или доверьте это приставке.",
 "Откройте файл .apk в Android на приставке. Его можно скачать там же или принести на флешке.",
@@ -268,11 +313,16 @@ window.TOOLS={
 "При первом запуске Windows может показать предупреждение. Скачивайте только отсюда или с нашего GitHub.",
 "Скачать для Android",
 "Скачать для Windows",
-"Загрузки откроются вместе с первой публичной версией."
+"Загрузки откроются вместе с первой публичной версией.",
+"CHOOSE YOUR BOX для Windows",
+"Сообщает накопителю, какая у вас приставка. Программа уже есть на диске SECRET STAGE; скачайте её здесь, если потеряете.",
+"Подключите накопитель Secret Stage к компьютеру, без других системных накопителей, и откройте CHOOSE YOUR BOX.exe.",
+"Выберите чип и модель, затем нажмите <b>Выбрать эту</b>.",
+"Сменили приставку? Откройте программу снова и выберите новую. Игры и прогресс останутся."
 ],
 "ja": [
 "追加ツール",
-"必要な人だけが使う2つのアプリです。イメージには入っておらず、別にダウンロードします。",
+"Secret Stageと一緒に使う3つのツールです。それぞれ別にダウンロードします。",
 "Androidアプリ",
 "つまようじを使わずにAndroidからSecret Stageへ移動できます。自動で移動させることもできます。",
 "TVボックスのAndroidで.apkを開きます。その場でダウンロードするか、USBメモリで持ってきます。",
@@ -295,11 +345,16 @@ window.TOOLS={
 "初回はWindowsの警告が出ることがあります。ここか、私たちのGitHubからだけダウンロードしてください。",
 "Android用をダウンロード",
 "Windows用をダウンロード",
-"ダウンロードは最初の公開版と同時に始まります。"
+"ダウンロードは最初の公開版と同時に始まります。",
+"Windows用 CHOOSE YOUR BOX",
+"お使いのTVボックスをドライブに設定します。SECRET STAGEドライブに最初から入っています。なくしたときはここからダウンロードしてください。",
+"Secret Stageのドライブだけをパソコンにつなぎ、CHOOSE YOUR BOX.exeを開きます。ほかのシステム用ドライブは外してください。",
+"チップとモデルを選び、<b>この本体を使う</b>を押します。",
+"TVボックスを替えたときは、もう一度開いて新しいものを選びます。ゲームと進み具合は残ります。"
 ],
 "zh": [
 "附加工具",
-"两个可选应用。它们不在镜像里，需要单独下载。",
+"三个配合 Secret Stage 使用的工具，分别下载。",
 "安卓应用",
 "不用牙签就能从安卓进入 Secret Stage，也可以让盒子自动进入。",
 "在盒子的安卓系统里打开 .apk。可以直接在那里下载，也可以用 U 盘带过去。",
@@ -322,11 +377,16 @@ window.TOOLS={
 "第一次打开时 Windows 可能会显示警告。请只从这里或我们的 GitHub 下载。",
 "下载安卓版",
 "下载 Windows 版",
-"下载将随第一个公开版本开放。"
+"下载将随第一个公开版本开放。",
+"Windows 版 CHOOSE YOUR BOX",
+"告诉存储盘你用的是哪款盒子。它已在 SECRET STAGE 盘里；如果丢失，可在这里下载。",
+"把 Secret Stage 存储盘接到电脑，不要同时连接其他系统盘，然后打开 CHOOSE YOUR BOX.exe。",
+"选择芯片和型号，然后点击<b>使用此盒子</b>。",
+"换了盒子？重新打开并选择新的即可。游戏和进度都会保留。"
 ],
 "ko": [
 "추가 도구",
-"선택해서 쓰는 앱 두 가지입니다. 이미지에는 들어 있지 않아 따로 내려받습니다.",
+"Secret Stage와 함께 쓰는 세 가지 도구입니다. 각각 따로 내려받습니다.",
 "안드로이드 앱",
 "이쑤시개 없이 안드로이드에서 Secret Stage로 이동하거나, 박스가 알아서 이동하게 합니다.",
 "박스의 안드로이드에서 .apk를 여세요. 거기서 내려받거나 USB 메모리로 옮기면 됩니다.",
@@ -349,6 +409,11 @@ window.TOOLS={
 "처음에는 Windows가 경고를 보여 줄 수 있습니다. 여기나 저희 GitHub에서만 내려받으세요.",
 "안드로이드용 다운로드",
 "Windows용 다운로드",
-"다운로드는 첫 공개 버전과 함께 열립니다."
+"다운로드는 첫 공개 버전과 함께 열립니다.",
+"Windows용 CHOOSE YOUR BOX",
+"어떤 박스를 쓰는지 드라이브에 알려 줍니다. SECRET STAGE 드라이브에 이미 들어 있으며, 없어졌다면 여기서 내려받으세요.",
+"다른 시스템 드라이브 없이 Secret Stage 드라이브만 PC에 연결하고 CHOOSE YOUR BOX.exe를 여세요.",
+"칩과 모델을 고른 뒤 <b>이 박스 사용</b> 버튼을 누르세요.",
+"박스를 바꿨나요? 다시 열어 새 박스를 고르세요. 게임과 진행 상황은 그대로 남습니다."
 ]
 };

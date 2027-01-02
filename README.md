@@ -8,4 +8,4 @@ Plain HTML, no build step. English first, Spanish with the button.
 
 - Guide: `guide.html`, texts in `guide-lang.js`, consoles in `systems.js`.
 - First release: put the link in `download` in `config.js`. The download buttons appear and the "in development" notes go away.
-- Tools: `tools.html`, texts in `tools-lang.js`. Put the links of the Android app and Check BIOS in `apk` and `biosTool` in `config.js`.
+- Tools: `tools.html`, texts in `tools-lang.js`. Put the download links in `boxTool`, `apk` and `biosTool` in `config.js`.
