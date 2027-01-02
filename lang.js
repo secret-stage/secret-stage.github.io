@@ -25,7 +25,7 @@ window.LANG={
 "Write the image",
 "Put it on a microSD card or USB drive. This erases everything on it.",
 "Pick your box",
-"On the COREELEC drive, open CHOOSE YOUR BOX.exe and select your chip and RAM.",
+"On the SECRET STAGE drive, open CHOOSE YOUR BOX.exe and select your chip and RAM.",
 "Plug in and power on",
 "Put the drive in the box, connect your controller and turn it on.",
 "These steps are for the first public version. We'll announce it on Discord.",
@@ -58,7 +58,9 @@ window.LANG={
 "This chip only has files for 2 and 4 GB.",
 "Pick the one for your box model:",
 "Use the 1gbit file if your box has Gigabit Ethernet:",
-"Your file is:"
+"Your file is:",
+"Guide",
+"Download"
 ],
 "es": [
 "¿Sirve en mi caja?",
@@ -85,7 +87,7 @@ window.LANG={
 "Graba la imagen",
 "Ponla en una microSD o una USB. Se borra todo lo que tenga.",
 "Elige tu caja",
-"En la unidad COREELEC abre CHOOSE YOUR BOX.exe y elige tu chip y tu memoria.",
+"En la unidad SECRET STAGE abre CHOOSE YOUR BOX.exe y elige tu chip y tu memoria.",
 "Conecta y prende",
 "Pon la memoria en la caja, conecta tu control y préndela.",
 "Estos pasos serán para la primera versión pública. Avisaremos en Discord cuando salga.",
@@ -118,7 +120,9 @@ window.LANG={
 "Este chip solo tiene archivos para 2 y 4 GB.",
 "Elige el de tu modelo de caja:",
 "Usa el archivo 1gbit si tu caja trae red Gigabit:",
-"Tu archivo es:"
+"Tu archivo es:",
+"Guía",
+"Descargar"
 ],
 "pt": [
 "Funciona na minha caixa?",
@@ -145,7 +149,7 @@ window.LANG={
 "Grave a imagem",
 "Coloque em um microSD ou pendrive. Isso apaga tudo o que houver nele.",
 "Escolha sua caixa",
-"Na unidade COREELEC, abra CHOOSE YOUR BOX.exe e escolha o chip e a memória.",
+"Na unidade SECRET STAGE, abra CHOOSE YOUR BOX.exe e escolha o chip e a memória.",
 "Conecte e ligue",
 "Coloque o pendrive ou cartão na caixa, conecte o controle e ligue.",
 "Estes passos são para a primeira versão pública. Avisaremos no Discord.",
@@ -178,7 +182,9 @@ window.LANG={
 "Este chip só tem arquivos para 2 e 4 GB.",
 "Escolha o do modelo da sua caixa:",
 "Use o arquivo 1gbit se sua caixa tem rede Gigabit:",
-"Seu arquivo é:"
+"Seu arquivo é:",
+"Guia",
+"Baixar"
 ],
 "fr": [
 "Compatible ?",
@@ -205,7 +211,7 @@ window.LANG={
 "Gravez l'image",
 "Sur une carte microSD ou une clé USB. Tout son contenu sera effacé.",
 "Choisissez votre boîtier",
-"Sur le lecteur COREELEC, ouvrez CHOOSE YOUR BOX.exe et choisissez la puce et la mémoire.",
+"Sur le lecteur SECRET STAGE, ouvrez CHOOSE YOUR BOX.exe et choisissez la puce et la mémoire.",
 "Branchez et allumez",
 "Mettez la clé ou la carte dans le boîtier, branchez la manette et allumez.",
 "Ces étapes valent pour la première version publique. Nous l'annoncerons sur Discord.",
@@ -238,7 +244,9 @@ window.LANG={
 "Cette puce n'a de fichiers que pour 2 et 4 Go.",
 "Choisissez celui de votre modèle :",
 "Prenez le fichier 1gbit si votre boîtier a un port Gigabit :",
-"Votre fichier :"
+"Votre fichier :",
+"Guide",
+"Télécharger"
 ],
 "de": [
 "Läuft es?",
@@ -265,7 +273,7 @@ window.LANG={
 "Image schreiben",
 "Auf eine microSD-Karte oder einen USB-Stick. Dabei wird alles darauf gelöscht.",
 "Box wählen",
-"Öffne auf dem Laufwerk COREELEC CHOOSE YOUR BOX.exe und wähle Chip und RAM.",
+"Öffne auf dem Laufwerk SECRET STAGE CHOOSE YOUR BOX.exe und wähle Chip und RAM.",
 "Anschließen und einschalten",
 "Karte oder Stick in die Box, Controller anschließen, einschalten.",
 "Diese Schritte gelten für die erste öffentliche Version. Wir kündigen sie auf Discord an.",
@@ -298,7 +306,9 @@ window.LANG={
 "Für diesen Chip gibt es nur Dateien für 2 und 4 GB.",
 "Wähle die für dein Modell:",
 "Nimm die 1gbit-Datei, wenn deine Box Gigabit-Ethernet hat:",
-"Deine Datei:"
+"Deine Datei:",
+"Anleitung",
+"Herunterladen"
 ],
 "it": [
 "Funziona sul mio box?",
@@ -325,7 +335,7 @@ window.LANG={
 "Scrivi l'immagine",
 "Su una microSD o una chiavetta USB. Cancella tutto quello che contiene.",
 "Scegli il tuo box",
-"Nell'unità COREELEC apri CHOOSE YOUR BOX.exe e scegli chip e memoria.",
+"Nell'unità SECRET STAGE apri CHOOSE YOUR BOX.exe e scegli chip e memoria.",
 "Collega e accendi",
 "Metti la memoria nel box, collega il controller e accendi.",
 "Questi passi valgono per la prima versione pubblica. La annunceremo su Discord.",
@@ -358,7 +368,9 @@ window.LANG={
 "Questo chip ha solo file per 2 e 4 GB.",
 "Scegli quello del tuo modello:",
 "Usa il file 1gbit se il tuo box ha la rete Gigabit:",
-"Il tuo file è:"
+"Il tuo file è:",
+"Guida",
+"Scarica"
 ],
 "pl": [
 "Czy zadziała?",
@@ -385,7 +397,7 @@ window.LANG={
 "Nagraj obraz",
 "Na kartę microSD lub pendrive. To usunie z nich wszystko.",
 "Wybierz swój box",
-"Na dysku COREELEC otwórz CHOOSE YOUR BOX.exe i wybierz układ oraz pamięć.",
+"Na dysku SECRET STAGE otwórz CHOOSE YOUR BOX.exe i wybierz układ oraz pamięć.",
 "Podłącz i włącz",
 "Włóż nośnik do boxa, podłącz kontroler i włącz.",
 "Te kroki dotyczą pierwszej publicznej wersji. Ogłosimy ją na Discordzie.",
@@ -418,7 +430,9 @@ window.LANG={
 "Ten układ ma pliki tylko dla 2 i 4 GB.",
 "Wybierz plik dla swojego modelu:",
 "Użyj pliku 1gbit, jeśli box ma sieć Gigabit:",
-"Twój plik:"
+"Twój plik:",
+"Poradnik",
+"Pobierz"
 ],
 "tr": [
 "Çalışır mı?",
@@ -445,7 +459,7 @@ window.LANG={
 "Görüntüyü yaz",
 "microSD karta veya USB belleğe. İçindeki her şey silinir.",
 "Kutunu seç",
-"COREELEC sürücüsünde CHOOSE YOUR BOX.exe dosyasını aç, çipini ve belleğini seç.",
+"SECRET STAGE sürücüsünde CHOOSE YOUR BOX.exe dosyasını aç, çipini ve belleğini seç.",
 "Tak ve aç",
 "Belleği kutuya tak, kumandanı bağla ve aç.",
 "Bu adımlar herkese açık ilk sürüm içindir. Discord'da duyuracağız.",
@@ -478,7 +492,9 @@ window.LANG={
 "Bu çipin yalnızca 2 ve 4 GB dosyaları var.",
 "Kutu modeline uygun olanı seç:",
 "Kutunda Gigabit ağ varsa 1gbit dosyasını kullan:",
-"Senin dosyan:"
+"Senin dosyan:",
+"Kılavuz",
+"İndir"
 ],
 "id": [
 "Bisa di box saya?",
@@ -505,7 +521,7 @@ window.LANG={
 "Tulis image",
 "Ke kartu microSD atau USB. Semua isinya akan terhapus.",
 "Pilih box kamu",
-"Di drive COREELEC, buka CHOOSE YOUR BOX.exe lalu pilih chip dan RAM.",
+"Di drive SECRET STAGE, buka CHOOSE YOUR BOX.exe lalu pilih chip dan RAM.",
 "Sambungkan dan nyalakan",
 "Masukkan ke box, sambungkan kontroler, lalu nyalakan.",
 "Langkah ini untuk versi publik pertama. Kami umumkan di Discord.",
@@ -538,7 +554,9 @@ window.LANG={
 "Chip ini hanya punya file untuk 2 dan 4 GB.",
 "Pilih yang sesuai model box kamu:",
 "Pakai file 1gbit jika box kamu punya jaringan Gigabit:",
-"File kamu:"
+"File kamu:",
+"Panduan",
+"Unduh"
 ],
 "ru": [
 "Подойдёт ли?",
@@ -565,7 +583,7 @@ window.LANG={
 "Запишите образ",
 "На карту microSD или флешку. Всё на ней будет стёрто.",
 "Выберите приставку",
-"На диске COREELEC откройте CHOOSE YOUR BOX.exe и выберите чип и память.",
+"На диске SECRET STAGE откройте CHOOSE YOUR BOX.exe и выберите чип и память.",
 "Подключите и включите",
 "Вставьте накопитель в приставку, подключите геймпад и включите.",
 "Эти шаги для первой публичной версии. О выходе сообщим в Discord.",
@@ -598,7 +616,9 @@ window.LANG={
 "У этого чипа есть файлы только для 2 и 4 ГБ.",
 "Выберите файл для своей модели:",
 "Берите файл 1gbit, если в приставке гигабитная сеть:",
-"Ваш файл:"
+"Ваш файл:",
+"Руководство",
+"Скачать"
 ],
 "ja": [
 "動く？",
@@ -625,7 +645,7 @@ window.LANG={
 "イメージを書き込む",
 "microSDカードかUSBメモリに書き込みます。中のデータはすべて消えます。",
 "本体を選ぶ",
-"COREELECドライブの CHOOSE YOUR BOX.exe を開き、チップとメモリを選びます。",
+"SECRET STAGEドライブの CHOOSE YOUR BOX.exe を開き、チップとメモリを選びます。",
 "つないで電源オン",
 "本体に差し込み、コントローラーをつないで電源を入れます。",
 "最初の公開版のための手順です。公開はDiscordでお知らせします。",
@@ -658,7 +678,9 @@ window.LANG={
 "このチップのファイルは2GBと4GB用だけです。",
 "本体のモデルに合うものを選んでください：",
 "ギガビットLANの本体なら1gbitのファイルを使ってください：",
-"使うファイル："
+"使うファイル：",
+"ガイド",
+"ダウンロード"
 ],
 "zh": [
 "能用吗？",
@@ -685,7 +707,7 @@ window.LANG={
 "写入镜像",
 "写入 microSD 卡或 U 盘。其中的所有内容都会被清除。",
 "选择你的盒子",
-"在 COREELEC 盘中打开 CHOOSE YOUR BOX.exe，选择芯片和内存。",
+"在 SECRET STAGE 盘中打开 CHOOSE YOUR BOX.exe，选择芯片和内存。",
 "连接并开机",
 "插入盒子，连接手柄，然后开机。",
 "以上步骤适用于首个公开版本。我们会在 Discord 上公布。",
@@ -718,7 +740,9 @@ window.LANG={
 "此芯片只有 2 GB 和 4 GB 的文件。",
 "选择与你的盒子型号对应的文件：",
 "如果盒子有千兆网口，请使用 1gbit 文件：",
-"你的文件："
+"你的文件：",
+"指南",
+"下载"
 ],
 "ko": [
 "되나요?",
@@ -745,7 +769,7 @@ window.LANG={
 "이미지 기록",
 "microSD 카드나 USB에 기록하세요. 안에 있던 내용은 모두 지워집니다.",
 "박스 선택",
-"COREELEC 드라이브에서 CHOOSE YOUR BOX.exe를 열고 칩과 메모리를 고르세요.",
+"SECRET STAGE 드라이브에서 CHOOSE YOUR BOX.exe를 열고 칩과 메모리를 고르세요.",
 "연결하고 켜기",
 "박스에 꽂고 컨트롤러를 연결한 뒤 켜세요.",
 "첫 공개 버전을 위한 단계입니다. Discord에서 알려 드리겠습니다.",
@@ -778,6 +802,8 @@ window.LANG={
 "이 칩은 2GB와 4GB용 파일만 있습니다.",
 "박스 모델에 맞는 것을 고르세요:",
 "기가비트 랜이 있는 박스라면 1gbit 파일을 쓰세요:",
-"사용할 파일:"
+"사용할 파일:",
+"가이드",
+"다운로드"
 ]
 };

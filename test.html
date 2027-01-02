@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test your box | Secret Stage</title>
+<meta name="description" content="Try Secret Stage on your TV box, mark what works and send us the report.">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:Unbounded;src:url(assets/unbounded-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Onest;src:url(assets/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--yel:#ffc21a;--ink:#17130f;--red:#ee3a2c;--cream:#fff8e6;--teal:#1b8f86}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:var(--cream);color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Unbounded,Arial Black,sans-serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,68px)}h2{font-size:clamp(25px,3.4vw,36px)}p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header,section{padding-inline:max(20px,calc((100vw - 960px)/2))}section{padding-block:clamp(44px,6vw,72px)}
+header{background:var(--yel);padding-block:14px clamp(40px,6vw,64px)}
+nav{display:flex;align-items:center;gap:12px;margin-bottom:clamp(28px,5vw,52px)}nav a{font-weight:600;margin-right:auto;min-height:44px;display:inline-flex;align-items:center}
+select,input,textarea{font:inherit;color:inherit;background:#fff;border:2px solid var(--ink);border-radius:12px;min-height:48px;padding:8px 14px;width:100%}
+nav select{width:auto;background:none;font-weight:600;min-height:44px}textarea{min-height:72px;resize:vertical}
+header p{font-size:clamp(18px,2vw,21px);margin-top:20px;max-width:46ch}
+.dark{background:var(--ink);color:var(--cream)}.dark ul{margin:22px 0 0;padding-left:22px;display:grid;gap:10px;max-width:66ch}.dark li::marker{color:var(--yel)}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:26px}label{font-weight:600;display:grid;gap:6px;align-content:start}small{font-size:15px;font-weight:400;color:#5d5243}
+ol{list-style:none;margin:26px 0 0;padding:0}ol>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:20px 0;border-top:2px solid #d9cdb2;align-items:center}
+ol b{font-size:19px;line-height:1.3;display:block}.r{display:flex;gap:8px}.r button{min-height:48px;padding:6px 16px;border:2px solid var(--ink);border-radius:12px;background:none;color:inherit;font:600 16px Onest,sans-serif;cursor:pointer}
+.r [data-v=ok][aria-pressed=true]{background:#14736b;color:#fff;border-color:#14736b}.r [data-v=no][aria-pressed=true]{background:#b9231a;color:#fff;border-color:#b9231a}
+ol textarea{grid-column:1/-1}.prog{font-weight:600;margin-top:14px}
+.yel{background:var(--yel)}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--cream);border-radius:18px;padding:20px;font:15px/1.5 ui-monospace,Consolas,monospace;margin:24px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.btn{display:inline-flex;align-items:center;min-height:52px;padding:10px 22px;border-radius:14px;border:2px solid var(--ink);background:var(--ink);color:var(--cream);font:600 17px/1.2 Onest,sans-serif;text-decoration:none;cursor:pointer}.btn.b{background:none;color:var(--ink)}
+.yel ul{margin:18px 0 0;padding-left:22px;display:grid;gap:8px;max-width:66ch}
+@media(max-width:620px){ol>li{grid-template-columns:minmax(0,1fr)}.r button{flex:1}}
+</style>
+</head>
+<body>
+<header><nav><a href="./" data-t="back"></a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
+<h1 data-t="h1"></h1><p data-t="lead"></p></header>
+<section class="dark"><h2 data-t="before"></h2><ul data-l="beforeL"></ul></section>
+<section><h2 data-t="box"></h2><div class="f" id="form"></div></section>
+<section style="padding-top:0"><h2 data-t="tests"></h2><p style="margin-top:12px" data-t="testsP"></p><p class="prog" id="prog" aria-live="polite"></p><ol id="list"></ol></section>
+<section class="yel"><h2 data-t="send"></h2><p style="margin-top:12px" data-t="sendP"></p><pre id="out" tabindex="0"></pre>
+<div class="acts"><button class="btn" id="cAll"></button><button class="btn b" id="cOk"></button><button class="btn b" id="cNo"></button><a class="btn b" id="dc" data-t="discord"></a></div>
+<p id="msg" role="status" style="font-weight:600;min-height:28px;margin-top:10px"></p>
+<ul data-l="sendL"></ul></section>
+<script src="config.js"></script>
+<script src="test-lang.js"></script>
+<script>
+{
+const T={
+en:{back:'Secret Stage',h1:'Test it on your box',lead:"We've only tried one box ourselves. Mark what works on yours and send us the report. It takes about 45 minutes, and every check is optional.",
+before:'Before you start',beforeL:['Use a drive with nothing you need on it. Writing the image erases it.','Android stays as it is. Take the drive out and the box starts like always.','You bring the games. Please don’t ask for games or BIOS files, or share them, on our Discord.'],
+box:'Your box',model:'Brand and model',chip:'Chip',ram:'RAM',dtb:'Option you picked in CHOOSE YOUR BOX',ver:'Secret Stage version',verH:'Settings, System, About Secret Stage',where:'Where the drive goes',w:['microSD slot','USB port'],pick:'Choose one',
+tests:'What to try',testsP:'Something failed? Mark it and tell us what you saw. A failure helps us as much as a success.',ok:'Works',no:'Fails',what:'What happened? When?',prog:(a,b)=>`${a} of ${b} checked`,
+send:'Send the report',sendP:'In Discord, type /report and paste each part in its box.',cAll:'Copy everything',cOk:'Copy what worked',cNo:'Copy what failed',discord:'Open Discord',cr:'Chip and RAM',vs:'Version',dr:'Drive',wk:'What worked',fl:'What failed',done:'Copied',bad:'Could not copy. Select the text and copy it by hand.',
+sendL:['If something failed, add the help report: Settings, System, Save a help report. It goes to the LOGS folder on the GAMES drive.','A photo of the screen helps too.','Check that your photo doesn’t show passwords or personal details.']},
+es:{back:'Secret Stage',h1:'Pruébalo en tu caja',lead:'Nosotros solo hemos probado una caja. Marca lo que funciona en la tuya y mándanos el reporte. Toma unos 45 minutos y ninguna prueba es obligatoria.',
+before:'Antes de empezar',beforeL:['Usa una memoria que no tenga nada importante. Al grabar la imagen se borra todo.','Tu Android se queda igual. Quitas la memoria y la caja enciende como siempre.','Los juegos los pones tú. Por favor, no pidas ni compartas juegos o BIOS en nuestro Discord.'],
+box:'Tu caja',model:'Marca y modelo',chip:'Chip',ram:'Memoria RAM',dtb:'Opción que elegiste en CHOOSE YOUR BOX',ver:'Versión de Secret Stage',verH:'Ajustes, Sistema, Acerca de Secret Stage',where:'Dónde va la memoria',w:['Ranura microSD','Puerto USB'],pick:'Elige una',
+tests:'Qué probar',testsP:'¿Algo falló? Márcalo y cuéntanos qué viste. Un fallo nos sirve tanto como un acierto.',ok:'Funciona',no:'Falla',what:'¿Qué pasó y cuándo?',prog:(a,b)=>`${a} de ${b} revisadas`,
+send:'Manda el reporte',sendP:'Sale en español, tal como lo escribiste. En Discord escribe /reportar y pega cada parte en su cuadro.',cAll:'Copiar todo',cOk:'Copiar lo que funcionó',cNo:'Copiar lo que falló',discord:'Abrir Discord',cr:'Chip y memoria',vs:'Versión',dr:'Memoria puesta en',wk:'Qué funcionó',fl:'Qué falló',done:'Copiado',bad:'No se pudo copiar. Selecciona el texto y cópialo a mano.',
+sendL:['Si algo falló, agrega el informe de ayuda: Ajustes, Sistema, Guardar informe de ayuda. Queda en la carpeta LOGS de la unidad GAMES.','También ayuda una foto de la pantalla.','Revisa que en la foto no salgan claves ni datos personales.']},
+pt:{back:'Secret Stage',h1:'Teste na sua caixa',lead:'Nós só testamos uma caixa. Marque o que funciona na sua e envie o relatório. Leva uns 45 minutos e nenhum teste é obrigatório.',
+before:'Antes de começar',beforeL:['Use um pendrive ou cartão sem nada importante. Gravar a imagem apaga tudo.','Seu Android continua igual. Tire o pendrive ou cartão e a caixa liga como sempre.','Os jogos são por sua conta. Por favor, não peça nem compartilhe jogos ou BIOS no nosso Discord.'],
+box:'Sua caixa',model:'Marca e modelo',chip:'Chip',ram:'Memória RAM',dtb:'Opção escolhida no CHOOSE YOUR BOX',ver:'Versão do Secret Stage',verH:'Ajustes, Sistema, Sobre o Secret Stage',where:'Onde vai a memória',w:['Slot microSD','Porta USB'],pick:'Escolha uma',
+tests:'O que testar',testsP:'Algo falhou? Marque e conte o que você viu. Uma falha ajuda tanto quanto um acerto.',ok:'Funciona',no:'Falha',what:'O que aconteceu e quando?',prog:(a,b)=>`${a} de ${b} verificados`,
+send:'Envie o relatório',sendP:'Ele sai em português, como você escreveu. No Discord, digite /report e cole cada parte no seu campo.',cAll:'Copiar tudo',cOk:'Copiar o que funcionou',cNo:'Copiar o que falhou',discord:'Abrir o Discord',cr:'Chip e memória',vs:'Versão',dr:'Memória em',wk:'O que funcionou',fl:'O que falhou',done:'Copiado',bad:'Não foi possível copiar. Selecione o texto e copie à mão.',
+sendL:['Se algo falhou, inclua o relatório de ajuda: Ajustes, Sistema, Salvar relatório de ajuda. Ele fica na pasta LOGS da unidade GAMES.','Uma foto da tela também ajuda.','Confira se a foto não mostra senhas nem dados pessoais.']}};
+// The report uses the title in the language the person chose
+const K=[
+[{en:['It starts','The logo shows, you choose a language and the menu opens.'],es:['Enciende','Sale el logo, eliges el idioma y se abre el menú.'],pt:['Liga','O logo aparece, você escolhe o idioma e o menu abre.']}],
+[{en:['The picture fits','Nothing is cut off at the edges of the TV.'],es:['La imagen cabe bien','No se corta nada en las orillas de la tele.'],pt:['A imagem cabe bem','Nada fica cortado nas bordas da TV.']}],
+[{en:['Sound on the TV','You hear the first intro and the games, with no crackling.'],es:['Sonido en la tele','Se oyen el primer intro y los juegos, sin ruidos.'],pt:['Som na TV','Dá para ouvir a primeira intro e os jogos, sem chiado.']}],
+[{en:['Your controller','It moves the menu and plays games. Tell us the model if it fails.'],es:['Tu control','Mueve el menú y sirve en los juegos. Si falla, dinos el modelo.'],pt:['Seu controle','Navega no menu e funciona nos jogos. Se falhar, diga o modelo.']}],
+[{en:['Two controllers, 20 minutes','Before playing: Settings, Controllers, Log controller problems. Stop it there when you finish.'],es:['Dos controles, 20 minutos','Antes de jugar: Ajustes, Controles, Registrar fallos de los controles. Al acabar, termínalo ahí mismo.'],pt:['Dois controles, 20 minutos','Antes de jogar: Ajustes, Controles, Registrar falhas dos controles. Pare o registro no mesmo lugar.']}],
+[{en:['8 and 16-bit games','Play one for five minutes.'],es:['Juegos de 8 y 16 bits','Juega uno durante cinco minutos.'],pt:['Jogos de 8 e 16 bits','Jogue um por cinco minutos.']}],
+[{en:['PlayStation','Play one for five minutes.'],es:['PlayStation','Juega uno durante cinco minutos.'],pt:['PlayStation','Jogue um por cinco minutos.']}],
+[{en:['N64 or Dreamcast','Turn on Settings, Picture and sound, Frames per second. Note the game and the lowest number.'],es:['N64 o Dreamcast','Enciende Ajustes, Pantalla y sonido, Cuadros por segundo. Anota el juego y el número más bajo.'],pt:['N64 ou Dreamcast','Ative Ajustes, Imagem e som, Quadros por segundo. Anote o jogo e o número mais baixo.']}],
+[{en:['Save and continue','Leave a game, open it again and continue.'],es:['Guardar y continuar','Sal de un juego, ábrelo otra vez y continúa.'],pt:['Salvar e continuar','Saia de um jogo, abra de novo e continue.']}],
+[{en:['Kodi and back','Settings, System, Open Kodi. Hold Start and Select for 3 seconds to return.'],es:['Ir a Kodi y volver','Ajustes, Sistema, Abrir Kodi. Para regresar, mantén Start y Select 3 segundos.'],pt:['Ir ao Kodi e voltar','Ajustes, Sistema, Abrir o Kodi. Para voltar, segure Start e Select por 3 segundos.']}],
+[{en:['Network cable','Settings, System, Network shows an address.'],es:['Red por cable','Ajustes, Sistema, Red muestra una dirección.'],pt:['Rede por cabo','Ajustes, Sistema, Rede mostra um endereço.']}],
+[{en:['Three restarts','Turn it off and on three times. The menu opens every time.'],es:['Tres reinicios','Apágala y enciéndela tres veces. El menú abre siempre.'],pt:['Três reinícios','Desligue e ligue três vezes. O menu abre sempre.']}],
+[{en:['Android is still there','Turn the box off, take the drive out and turn it on.'],es:['Android sigue ahí','Apaga la caja, quita la memoria y enciéndela.'],pt:['O Android continua lá','Desligue a caixa, tire o pendrive ou cartão e ligue.']}]];
+const F=[['model','X96 X4'],['chip',['S905Y4','S905W2','S905X4','A311D2','S928X']],['ram',['2 GB','4 GB','8 GB','16 GB']],['dtb','s4_s905y4_2g'],['ver','','verH'],['where',['microSD slot','USB port'],,'w']];
+// The other ten languages come from test-lang.js
+for(const[l,m]of Object.entries(window.MAS||{})){T[l]={...m,back:'Secret Stage',beforeL:[m.b1,m.b2,m.b3],w:[m.w1,m.w2],sendL:[m.s1,m.s2,m.s3],prog:(a,b)=>m.prog.replace('{a}',a).replace('{b}',b)};K.forEach((x,i)=>x[0][l]=[m.k[i*2],m.k[i*2+1]])}
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+let S={f:{},r:{},n:{}};try{S=Object.assign(S,JSON.parse(localStorage.getItem('report')||'{}'));S.lang=localStorage.getItem('lang')||'en'}catch{}
+if(!T[S.lang])S.lang='en';
+const keep=()=>{try{localStorage.setItem('report',JSON.stringify(S))}catch{}};
+const parts=()=>{const ok=[],no=[];K.forEach((x,i)=>{const k=x[0][S.lang][0].replace(/, /g,' · ');if(S.r[i]==='ok')ok.push(k);if(S.r[i]==='no')no.push(k+((S.n[i]||'').trim()?': '+S.n[i].trim():''))});return[ok.join(', '),no.join('\n')]};
+const all=()=>{const f=S.f,[a,b]=parts(),x=[f.chip,f.ram].filter(Boolean).join(', ');const t=T[S.lang],w=t.w[['microSD slot','USB port'].indexOf(f.where)];return`${t.model}: ${f.model||'-'}\n${t.cr}: ${x||'-'}\ndtb: ${f.dtb||'-'}\n${t.vs}: ${f.ver||'-'}\n${t.dr}: ${w||'-'}\n\n${t.wk}:\n${a||'-'}\n\n${t.fl}:\n${b||'-'}`};
+function upd(){const n=Object.keys(S.r).length;$('prog').textContent=T[S.lang].prog(n,K.length);$('out').textContent=all();const[a,b]=parts();$('cOk').disabled=!a;$('cNo').disabled=!b;$('cOk').style.opacity=a?1:.45;$('cNo').style.opacity=b?1:.45;keep()}
+function row(i){const t=T[S.lang],[a,b]=K[i][0][S.lang],v=S.r[i];return`<li data-i="${i}"><div><b>${a}</b><small>${b}</small></div><div class="r" role="group" aria-label="${a}"><button type="button" data-v="ok" aria-pressed="${v==='ok'}">${t.ok}</button><button type="button" data-v="no" aria-pressed="${v==='no'}">${t.no}</button></div>${v==='no'?`<textarea maxlength="200" aria-label="${t.what}" placeholder="${t.what}">${esc(S.n[i]||'')}</textarea>`:''}</li>`}
+function draw(){const t=T[S.lang];document.documentElement.lang=S.lang;$('lang').value=S.lang;
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);document.querySelectorAll('[data-l]').forEach(e=>e.innerHTML=t[e.dataset.l].map(x=>`<li>${x}</li>`).join(''));
+for(const k of['cAll','cOk','cNo'])$(k).textContent=t[k];
+$('form').innerHTML=F.map(([k,o,h,w])=>`<label>${t[k]}${Array.isArray(o)?`<select data-k="${k}"><option value="">${t.pick}</option>${o.map((x,i)=>`<option value="${x}"${S.f[k]===x?' selected':''}>${w?t[w][i]:x}</option>`).join('')}</select>`:`<input data-k="${k}" maxlength="80" autocomplete="off" placeholder="${o}" value="${esc(S.f[k]||'')}">`}${h?`<small>${t[h]}</small>`:''}</label>`).join('');
+$('list').innerHTML=K.map((_,i)=>row(i)).join('');upd()}
+$('lang').onchange=e=>{S.lang=e.target.value;try{localStorage.setItem('lang',S.lang)}catch{}draw()};
+$('form').oninput=e=>{S.f[e.target.dataset.k]=e.target.value;upd()};
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;const l=b.closest('li'),i=l.dataset.i,v=b.dataset.v;if(S.r[i]===v)delete S.r[i];else S.r[i]=v;l.outerHTML=row(i);const m=$('list').querySelector(`[data-i="${i}"]`);(S.r[i]==='no'?m.querySelector('textarea'):m.querySelector(`[data-v=${v}]`)).focus();upd()};
+$('list').oninput=e=>{S.n[e.target.closest('li').dataset.i]=e.target.value;upd()};
+const copy=async s=>{const t=T[S.lang];try{await navigator.clipboard.writeText(s);$('msg').textContent=t.done}catch{getSelection().selectAllChildren($('out'));$('msg').textContent=t.bad}};
+$('cAll').onclick=()=>copy(all());$('cOk').onclick=()=>copy(parts()[0]);$('cNo').onclick=()=>copy(parts()[1]);
+$('dc').href=(window.LINKS||{}).discord||'#';
+draw();
+}
+</script>
+</body>
+</html>

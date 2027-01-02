@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guide | Secret Stage</title>
+<meta name="description" content="Install Secret Stage on your Amlogic TV box, add your games and fix common problems.">
+<link rel="icon" href="assets/icon.png">
+<style>
+@font-face{font-family:Unbounded;src:url(assets/unbounded-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Onest;src:url(assets/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--yel:#ffc21a;--ink:#17130f;--red:#ee3a2c;--cream:#fff8e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--cream);color:var(--ink);font:17px/1.6 Onest,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+h1,h2,h3{font-family:Unbounded,Arial Black,sans-serif;font-weight:800;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,84px);line-height:1}h2{font-size:clamp(26px,3.8vw,42px)}h3{font-size:19px;line-height:1.3}p{margin:0;max-width:64ch}b{font-weight:700}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header,section{padding-inline:max(20px,calc((100vw - 1080px)/2))}section{padding-block:clamp(48px,6.5vw,84px)}
+header{background:var(--yel);padding-block:14px clamp(36px,5vw,56px)}
+nav.top{display:flex;align-items:center;gap:12px;margin-bottom:clamp(28px,5vw,56px)}nav.top a{font-weight:600;margin-right:auto;min-height:44px;display:inline-flex;align-items:center}
+select,input{font:inherit;color:inherit;border:2px solid var(--ink);border-radius:12px;min-height:48px;padding:8px 14px;background:#fff}nav.top select{background:none;font-weight:600;min-height:44px}
+.lead{font-size:clamp(18px,2vw,22px);margin:20px 0 28px;max-width:40ch}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 24px;border-radius:14px;border:2px solid var(--ink);background:var(--ink);color:var(--cream);font:600 17px/1.2 Onest,sans-serif;text-decoration:none}.btn.b{background:none;color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.dark{background:var(--ink);color:var(--cream)}.yel{background:var(--yel)}.dark p{color:#d9cfbd}.dark h3{color:var(--yel)}
+.toc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:22px;gap:0 40px}.toc a{min-height:48px;display:flex;align-items:center;font-weight:600;text-decoration:none;border-bottom:1px solid #3a332b}.toc a:hover{color:var(--yel)}
+ul{margin:22px 0 0;padding-left:22px;display:grid;gap:10px;max-width:68ch}li::marker{color:var(--red)}
+ol{margin:36px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:36px}
+.steps>li,.num>li{counter-increment:n;padding-left:68px;position:relative}.steps>li::before,.num>li::before{content:counter(n);position:absolute;left:0;top:-5px;width:46px;height:46px;border-radius:14px;background:var(--ink);color:var(--yel);font:800 20px/46px Unbounded,sans-serif;text-align:center}
+.steps>.tip{counter-increment:none}.steps>.tip::before{content:"?";background:var(--red);color:#fff}
+.steps p{margin-top:8px}.num{gap:24px;margin-top:30px}.num>li{min-height:46px;max-width:74ch;padding-top:6px}.num>li::before{top:0}
+img{display:block;width:100%;max-width:680px;height:auto;margin-top:22px;border-radius:16px;border:2px solid var(--ink)}
+.sub{margin-top:44px}h2+p,p+p{margin-top:16px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 56px;margin-top:36px}.cards p{margin-top:8px}
+.wide{overflow-x:auto;margin-top:26px}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:start;padding:12px 14px 12px 0;border-bottom:1px solid #d9cdb2;vertical-align:top}thead th{border-bottom:2px solid var(--ink)}tbody th{font-weight:600}
+.yel th,.yel td{border-color:#c99200}.yel thead th{border-color:var(--ink)}code{font:600 16px ui-monospace,Consolas,monospace}.fx{color:#5d5243;font-size:15px}
+#q{display:block;width:100%;max-width:420px;margin-top:26px}.tag{font-weight:600}.tag.y{color:#a9200f}
+details{border-top:2px solid #3a332b}details:last-child{border-bottom:2px solid #3a332b}summary{cursor:pointer;font-weight:600;font-size:19px;padding:16px 0;line-height:1.35}details p{padding-bottom:20px}.qs{margin-top:30px}
+.ai{font-size:15px;margin-top:32px}
+@media(max-width:760px){.toc{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.cards{grid-template-columns:minmax(0,1fr)}.steps>li,.num>li{padding-left:58px}
+#sys thead{display:none}#sys tr{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:12px 0;border-bottom:1px solid #d9cdb2;gap:2px 14px}#sys th,#sys td{border:0;padding:0}#sys .fx{grid-column:1/-1;grid-row:3}#sys .fo{grid-column:1/-1;grid-row:2}#sys .bi{grid-column:2;grid-row:1}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="top"><a href="./" data-g="3"></a><select id="lang" aria-label="Language"><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="it" lang="it">Italiano</option><option value="pl" lang="pl">Polski</option><option value="tr" lang="tr">Türkçe</option><option value="id" lang="id">Bahasa Indonesia</option><option value="ru" lang="ru">Русский</option><option value="ja" lang="ja">日本語</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ko" lang="ko">한국어</option></select></nav>
+<h1 data-g="0"></h1><p class="lead" data-g="1"></p><div class="acts"><a class="btn" id="dl" data-g="2"></a><span id="soon"></span></div></header>
+<section class="dark toc"><a href="#need" data-g="4"></a><a href="#install" data-g="10"></a><a href="#games" data-g="23"></a><a href="#bios" data-g="35"></a><a href="#buttons" data-g="39"></a><a href="#options" data-g="51"></a><a href="#systems" data-g="68"></a><a href="#trouble" data-g="79"></a><a href="#help" data-g="96"></a></section>
+<section id="need"><h2 data-g="4"></h2><ul><li><span data-g="5"></span>. <a href="./#box" data-g="6"></a></li><li data-g="7"></li><li data-g="8"></li><li data-g="9"></li></ul></section>
+<section id="install" class="yel"><h2 data-g="10"></h2><ol class="steps"><li><h3 data-g="11"></h3><p data-g="12"></p></li><li><h3 data-g="13"></h3><p data-g="14"></p></li><li><h3 data-g="15"></h3><p data-g="16"></p><img data-img="box" width="1000" height="720" loading="lazy" alt=""></li><li><h3 data-g="17"></h3><p data-g="18"></p></li><li class=tip><h3 data-g="19"></h3><p data-g="20"></p></li><li><h3 data-g="21"></h3><p data-g="22"></p><img data-img="language" width="1280" height="720" loading="lazy" alt=""></li></ol></section>
+<section id="games"><h2 data-g="23"></h2><p data-g="24"></p><ol class="num"><li data-g="25"></li><li data-g="26"></li><li data-g="27"></li><li data-g="28"></li></ol><p style="margin-top:26px"><a class="btn b" href="#systems" data-g="29"></a></p><img data-img="menu" width="1280" height="720" loading="lazy" alt=""><h3 class="sub" data-g="30"></h3><ul><li data-g="31"></li><li data-g="32"></li><li data-g="33"></li><li data-g="34"></li></ul></section>
+<section id="bios" class="dark"><h2 data-g="35"></h2><p data-g="36"></p><p data-g="37"></p><p data-g="38"></p><img data-img="bios" width="1100" height="760" loading="lazy" alt=""></section>
+<section id="buttons" class="yel"><h2 data-g="39"></h2><p data-g="40"></p><div class="wide"><table><thead><tr><th data-g="41"></th><th data-g="42"></th><th>Xbox</th><th>PlayStation</th></tr></thead><tbody><tr><th scope="row" data-g="43"></th><td>X, Enter</td><td>A</td><td>✕</td></tr><tr><th scope="row" data-g="44"></th><td>Z, Esc</td><td>B</td><td>○</td></tr><tr><th scope="row" data-g="45"></th><td>1</td><td>Menu ☰</td><td>Options</td></tr><tr><th scope="row" data-g="46"></th><td>5, Tab</td><td>View ⧉</td><td>Create</td></tr><tr><th scope="row" data-g="47"></th><td>S</td><td>Y</td><td>△</td></tr><tr><th scope="row" data-g="48"></th><td>A, F</td><td>X</td><td>□</td></tr><tr><th scope="row" data-g="49"></th><td>F1</td><td>Start + Select</td><td>Start + Select</td></tr><tr><th scope="row" data-g="50"></th><td>Esc ×2</td><td>↓ + Select ×2</td><td>↓ + Select ×2</td></tr></tbody></table></div></section>
+<section id="options"><h2 data-g="51"></h2><div class="cards"><div><h3 data-g="52"></h3><p data-g="53"></p></div><div><h3 data-g="54"></h3><p data-g="55"></p></div><div><h3 data-g="56"></h3><p data-g="57"></p></div><div><h3 data-g="58"></h3><p data-g="59"></p></div><div><h3 data-g="60"></h3><p data-g="61"></p></div><div><h3 data-g="62"></h3><p data-g="63"></p></div><div><h3 data-g="64"></h3><p data-g="65"></p></div><div><h3 data-g="66"></h3><p data-g="67"></p></div></div><img data-img="settings" width="1280" height="720" loading="lazy" alt=""></section>
+<section id="systems" style="padding-top:0"><h2 data-g="68"></h2><p data-g="69"></p><input id="q" type="search" autocomplete="off"><div class="wide"><table id="sys"><thead><tr><th data-g="71"></th><th data-g="72"></th><th data-g="73"></th><th>BIOS</th></tr></thead><tbody id="rows"></tbody></table></div><p id="none" role="status"></p></section>
+<section id="trouble" class="dark"><h2 data-g="79"></h2><div class="qs"><details><summary data-g="80"></summary><p data-g="81"></p></details><details><summary data-g="82"></summary><p data-g="83"></p></details><details><summary data-g="84"></summary><p data-g="85"></p></details><details><summary data-g="86"></summary><p data-g="87"></p></details><details><summary data-g="88"></summary><p data-g="89"></p></details><details><summary data-g="90"></summary><p data-g="91"></p></details><details><summary data-g="92"></summary><p data-g="93"></p></details><details><summary data-g="94"></summary><p data-g="95"></p></details></div></section>
+<section id="help" class="yel"><h2 data-g="96"></h2><p data-g="97"></p><div class="acts" style="margin-top:26px"><a class="btn" id="dc" data-g="98"></a><a class="btn b" href="test.html" data-g="99"></a></div><p class="ai" data-g="100"></p></section>
+<script src="config.js"></script>
+<script src="lang.js"></script>
+<script src="guide-lang.js"></script>
+<script src="systems.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),G=window.GUIDE,A=window.LINKS||{};let L='en';
+const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+// Every word must appear in the name, folder or file types
+function rows(){const t=G[L],q=plain($('q').value).split(/\s+/).filter(Boolean),r=window.SYS.filter(s=>{const h=plain(s[0]+' '+s[1]+' '+s[2]);return q.every(w=>h.includes(w))});
+$('rows').innerHTML=r.map(s=>`<tr><th scope="row">${s[0].replace('&','&amp;')}</th><td class="fo"><code>${s[1]}</code></td><td class="fx">${s[2]}</td><td class="bi"><span class="tag${s[3]===74?' y':''}">${s[3]===77?'<span aria-label="'+t[77]+'">–</span>':t[s[3]]}</span></td></tr>`).join('');
+$('sys').hidden=!r.length;$('none').textContent=r.length?'':t[78]}
+function set(l){L=G[l]?l:'en';const t=G[L];document.documentElement.lang=L==='zh'?'zh-Hans':L;$('lang').value=L;document.title=t[0]+' | Secret Stage';
+document.querySelectorAll('[data-g]').forEach(e=>e.innerHTML=t[+e.dataset.g]);
+document.querySelectorAll('[data-img]').forEach(e=>{e.src=`assets/guide/${e.dataset.img}-${L==='es'?'es':'en'}.webp`});
+const alt={box:15,language:21,menu:68,bios:35,settings:51};document.querySelectorAll('[data-img]').forEach(e=>e.alt=t[alt[e.dataset.img]]);
+$('q').placeholder=t[70];$('q').setAttribute('aria-label',t[70]);$('dl').hidden=!A.download;$('dl').style.display=A.download?'':'none';$('soon').textContent=A.download?'':window.LANG[L][7];rows()}
+$('dl').href=A.download||'#';$('dc').href=A.discord||'#';$('q').oninput=rows;
+$('lang').onchange=e=>{set(e.target.value);try{localStorage.setItem('lang',L)}catch{}};
+let s='en';try{s=localStorage.getItem('lang')||'en'}catch{}set(s);if(location.hash)document.querySelector(location.hash)?.scrollIntoView();
+}
+</script>
+</body>
+</html>
